@@ -59,7 +59,7 @@
     },
     {
       "id": "antler-ammunition",
-      "title": "Antler Ammunition",
+      "title": "Antler Bullet",
       "category": "Items",
       "typeLabel": "Ammunition",
       "levelLabel": "Item 2",
@@ -69,9 +69,9 @@
         "Alchemical"
       ],
       "summary": "Bony projections erupt from a struck target and attempt to pin it to a nearby surface.",
-      "intro": "When activated antler ammunition hits a target, bony, antler-like projections grow in an attempt to pin the target.",
+      "intro": "An inky black round sprouts branching thorns on impact.",
       "source": "Antler Ammunition.pdf",
-      "contentHtml": "\n        <dl class=\"stat-block\">\n        <div class=\"stat-line\"><dt>Price</dt><dd>7 gp</dd></div>\n        <div class=\"stat-line\"><dt>Ammunition</dt><dd>Arrows and bolts</dd></div>\n        <div class=\"stat-line\"><dt>Bulk</dt><dd>—</dd></div>\n          <div class=\"stat-line\"><dt>Activate</dt><dd><span class=\"action-icon\" aria-label=\"one action\">◆</span> (Manipulate)</dd></div>\n        </dl>\n        <p>The target must succeed at a DC 16 Reflex save or become stuck to the surface, taking the critical specialization effect of a bow.</p>\n        <p>If the hit with the antler ammunition is a critical hit and you have access to the critical specialization of your weapon, the DC of the Athletics check increases to 15.</p>\n        <h2>Bow Critical Specialization</h2>\n        <p>If the target of the critical hit is adjacent to a surface, it gets stuck to that surface by the projectile. The target is immobilized and must spend an Interact action to attempt a DC 10 Athletics check to pull the projectile free; it can't move from its space until it succeeds.</p>\n        <p>The creature doesn't become stuck if it is incorporeal, is liquid (like a water elemental or some oozes), or could otherwise escape without effort.</p>\n      "
+      "contentHtml": "\n        <dl class=\"stat-block\">\n        <div class=\"stat-line\"><dt>Price</dt><dd>7 gp</dd></div>\n        <div class=\"stat-line\"><dt>Ammunition</dt><dd>Firearm rounds</dd></div>\n        <div class=\"stat-line\"><dt>Bulk</dt><dd>—</dd></div>\n          <div class=\"stat-line\"><dt>Activate</dt><dd><span class=\"action-icon\" aria-label=\"one action\">◆</span> (Manipulate)</dd></div>\n        </dl>\n        <p>The target must succeed at a DC 16 Reflex save or become stuck to the surface, taking the critical specialization effect of a bow.</p>\n        <p>If the hit with the antler ammunition is a critical hit and you have access to the critical specialization of your weapon, the DC of the Athletics check increases to 15.</p>\n        <h2>Bow Critical Specialization</h2>\n        <p>If the target of the critical hit is adjacent to a surface, it gets stuck to that surface by the projectile. The target is immobilized and must spend an Interact action to attempt a DC 10 Athletics check to pull the projectile free; it can't move from its space until it succeeds.</p>\n        <p>The creature doesn't become stuck if it is incorporeal, is liquid (like a water elemental or some oozes), or could otherwise escape without effort.</p>\n      "
     },
     {
       "id": "non-lethal-ammunition",
@@ -88,7 +88,7 @@
       "summary": "A rubberized round that trades stopping power and effective range for nonlethal damage.",
       "intro": "A rubberized round that inflicts nonlethal damage.",
       "source": "Non-Lethal Ammunition Pathbuilder.png",
-      "contentHtml": "\n        <dl class=\"stat-block\">\n          <div class=\"stat-line\"><dt>Price</dt><dd>4 gp</dd></div>\n        </dl>\n        <p>When used, the damage die of the weapon is decreased by one die, to a minimum of 1d4.</p>\n        <p>Targets are treated as one range increment farther away.</p>\n      "
+      "contentHtml": "\n        <dl class=\"stat-block\">\n          <div class=\"stat-line\"><dt>Price</dt><dd>3 gp</dd></div>\n        </dl>\n        <p>When used, the damage die of the weapon is decreased by one die, to a minimum of 1d4.</p>\n        <p>Targets are treated as one range increment farther away.</p>\n      "
     },
     {
       "id": "tiger-stance-razor-claws",
@@ -1247,10 +1247,10 @@
       "traits": [
         "Formula"
       ],
-      "summary": "A regular crafting formula with DC 13 and a 1.5 gp initial cost.",
-      "intro": "This formula uses WE4LAND’s regular one-day crafting process rather than Advanced Alchemy.",
+      "summary": "Crafting DC 13 with an initial cost of 1.5 gp.",
+      "intro": "A known formula takes one day, including the first craft. Without one, each invention check takes two days. Successful invention yields the item and its formula.",
       "source": "Feedback for Homebrew GitHub Site | Tabletop Projects – Feedback 9",
-      "contentHtml": "\n      \n      <dl class=\"stat-block\">\n        <div class=\"stat-line\"><dt>Formula</dt><dd>Dread Ampoule (Lesser)</dd></div>\n        <div class=\"stat-line\"><dt>Known By</dt><dd>WE4LAND – PU373</dd></div>\n        \n      </dl>\n      <p><a href=\"https://2e.aonprd.com/Equipment.aspx?ID=3292\" target=\"_blank\" rel=\"noreferrer\">Open the corresponding item on Archives of Nethys</a>.</p>\n    \n      <section class=\"rules-subcard crafting-panel\">\n        <p class=\"formula-kicker\">Regular Crafting Formula</p>\n        <h3>Crafting Requirements</h3>\n        <p>Crafting this item requires <strong>1 day</strong>, a workshop, and the appropriate crafting tools.</p>\n        <dl class=\"stat-block crafting-costs\">\n          <div class=\"stat-line\"><dt>Crafting DC</dt><dd>13 (13 from item level)</dd></div>\n          <div class=\"stat-line\"><dt>Initial Cost</dt><dd>1.5 gp</dd></div>\n          <div class=\"stat-line\"><dt>Final Cost</dt><dd>1.5 gp</dd></div>\n          <div class=\"stat-line\"><dt>10% of Initial Cost</dt><dd>0.15 gp</dd></div>\n        </dl>\n        \n    <h3>Crafting Results</h3>\n    <div class=\"table-wrap\">\n      <table>\n        <thead><tr><th>Result</th><th>Consequence</th></tr></thead>\n        <tbody>\n          <tr><td>Critical Failure</td><td>Waste the day. Waste 10% of the initial cost.</td></tr>\n          <tr><td>Failure</td><td>Waste the day. Start over.</td></tr>\n          <tr><td>Success</td><td>Pay the final cost. Make the item.</td></tr>\n          <tr><td>Critical Success</td><td>Reduce the total cost by an amount determined by the GM.</td></tr>\n        </tbody>\n      </table>\n    </div>\n  \n      </section>\n    ",
+      "contentHtml": "\n      \n      <dl class=\"stat-block\">\n        <div class=\"stat-line\"><dt>Formula</dt><dd>Dread Ampoule (Lesser)</dd></div>\n        <div class=\"stat-line\"><dt>Known By</dt><dd>WE4LAND – PU373</dd></div>\n        \n      </dl>\n      <p><a href=\"https://2e.aonprd.com/Equipment.aspx?ID=3292\" target=\"_blank\" rel=\"noreferrer\">Open the corresponding item on Archives of Nethys</a>.</p>\n    \n      <section class=\"rules-subcard crafting-panel\">\n        <p class=\"formula-kicker\">Regular Crafting Formula</p>\n        <h3>Crafting Requirements</h3>\n        <p>With a formula, crafting this item requires <strong>1 day</strong>, a workshop, and the appropriate crafting tools.</p>\n        <dl class=\"stat-block crafting-costs\">\n          <div class=\"stat-line\"><dt>Crafting DC</dt><dd>13 (15 from item level, -2 from previous crafting)</dd></div>\n          <div class=\"stat-line\"><dt>Initial Cost</dt><dd>1.5 gp</dd></div>\n          <div class=\"stat-line\"><dt>Final Cost</dt><dd>1.5 gp</dd></div>\n          <div class=\"stat-line\"><dt>10% of Item Cost</dt><dd>0.3 gp</dd></div>\n        </dl>\n        \n    <h3>Crafting Results</h3>\n    <div class=\"table-wrap\">\n      <table>\n        <thead><tr><th>Result</th><th>Consequence</th></tr></thead>\n        <tbody>\n          <tr><td>Critical Failure</td><td>Lose the time spent and 10% of the item's total cost.</td></tr>\n          <tr><td>Failure</td><td>Lose the time spent. Start over.</td></tr>\n          <tr><td>Success</td><td>Pay the final cost. Make the item.</td></tr>\n          <tr><td>Critical Success</td><td>Reduce the total cost by an amount determined by the GM.</td></tr>\n        </tbody>\n      </table>\n    </div>\n  \n      </section>\n    ",
       "cardBadges": [
         "Regular Crafting"
       ],
@@ -1259,7 +1259,7 @@
         "dc": 13,
         "initial": 1.5,
         "final": 1.5,
-        "tenPercent": 0.15
+        "tenPercent": 0.3
       },
       "formulaOwners": [
         "WE4LAND"
@@ -1363,10 +1363,10 @@
       "traits": [
         "Formula"
       ],
-      "summary": "A regular crafting formula with DC 13 and a 1.5 gp initial cost.",
-      "intro": "This formula uses WE4LAND’s regular one-day crafting process rather than Advanced Alchemy.",
+      "summary": "Crafting DC 13 with an initial cost of 1.5 gp.",
+      "intro": "A known formula takes one day, including the first craft. Without one, each invention check takes two days. Successful invention yields the item and its formula.",
       "source": "Feedback for Homebrew GitHub Site | Tabletop Projects – Feedback 9",
-      "contentHtml": "\n      \n      <dl class=\"stat-block\">\n        <div class=\"stat-line\"><dt>Formula</dt><dd>Glue Bomb (Lesser)</dd></div>\n        <div class=\"stat-line\"><dt>Known By</dt><dd>WE4LAND – PU373</dd></div>\n        \n      </dl>\n      <p><a href=\"https://2e.aonprd.com/Equipment.aspx?ID=3295\" target=\"_blank\" rel=\"noreferrer\">Open the corresponding item on Archives of Nethys</a>.</p>\n    \n      <section class=\"rules-subcard crafting-panel\">\n        <p class=\"formula-kicker\">Regular Crafting Formula</p>\n        <h3>Crafting Requirements</h3>\n        <p>Crafting this item requires <strong>1 day</strong>, a workshop, and the appropriate crafting tools.</p>\n        <dl class=\"stat-block crafting-costs\">\n          <div class=\"stat-line\"><dt>Crafting DC</dt><dd>13 (15 from item level, -2 from previous crafting)</dd></div>\n          <div class=\"stat-line\"><dt>Initial Cost</dt><dd>1.5 gp</dd></div>\n          <div class=\"stat-line\"><dt>Final Cost</dt><dd>1.5 gp</dd></div>\n          <div class=\"stat-line\"><dt>10% of Initial Cost</dt><dd>0.15 gp</dd></div>\n        </dl>\n        \n    <h3>Crafting Results</h3>\n    <div class=\"table-wrap\">\n      <table>\n        <thead><tr><th>Result</th><th>Consequence</th></tr></thead>\n        <tbody>\n          <tr><td>Critical Failure</td><td>Waste the day. Waste 10% of the initial cost.</td></tr>\n          <tr><td>Failure</td><td>Waste the day. Start over.</td></tr>\n          <tr><td>Success</td><td>Pay the final cost. Make the item.</td></tr>\n          <tr><td>Critical Success</td><td>Reduce the total cost by an amount determined by the GM.</td></tr>\n        </tbody>\n      </table>\n    </div>\n  \n      </section>\n    ",
+      "contentHtml": "\n      \n      <dl class=\"stat-block\">\n        <div class=\"stat-line\"><dt>Formula</dt><dd>Glue Bomb (Lesser)</dd></div>\n        <div class=\"stat-line\"><dt>Known By</dt><dd>WE4LAND – PU373</dd></div>\n        \n      </dl>\n      <p><a href=\"https://2e.aonprd.com/Equipment.aspx?ID=3295\" target=\"_blank\" rel=\"noreferrer\">Open the corresponding item on Archives of Nethys</a>.</p>\n    \n      <section class=\"rules-subcard crafting-panel\">\n        <p class=\"formula-kicker\">Regular Crafting Formula</p>\n        <h3>Crafting Requirements</h3>\n        <p>With a formula, crafting this item requires <strong>1 day</strong>, a workshop, and the appropriate crafting tools.</p>\n        <dl class=\"stat-block crafting-costs\">\n          <div class=\"stat-line\"><dt>Crafting DC</dt><dd>13 (15 from item level, -2 from previous crafting)</dd></div>\n          <div class=\"stat-line\"><dt>Initial Cost</dt><dd>1.5 gp</dd></div>\n          <div class=\"stat-line\"><dt>Final Cost</dt><dd>1.5 gp</dd></div>\n          <div class=\"stat-line\"><dt>10% of Item Cost</dt><dd>0.3 gp</dd></div>\n        </dl>\n        \n    <h3>Crafting Results</h3>\n    <div class=\"table-wrap\">\n      <table>\n        <thead><tr><th>Result</th><th>Consequence</th></tr></thead>\n        <tbody>\n          <tr><td>Critical Failure</td><td>Lose the time spent and 10% of the item's total cost.</td></tr>\n          <tr><td>Failure</td><td>Lose the time spent. Start over.</td></tr>\n          <tr><td>Success</td><td>Pay the final cost. Make the item.</td></tr>\n          <tr><td>Critical Success</td><td>Reduce the total cost by an amount determined by the GM.</td></tr>\n        </tbody>\n      </table>\n    </div>\n  \n      </section>\n    ",
       "cardBadges": [
         "Regular Crafting"
       ],
@@ -1375,7 +1375,7 @@
         "dc": 13,
         "initial": 1.5,
         "final": 1.5,
-        "tenPercent": 0.15
+        "tenPercent": 0.3
       },
       "formulaOwners": [
         "WE4LAND"
@@ -1391,10 +1391,10 @@
       "traits": [
         "Formula"
       ],
-      "summary": "A regular crafting formula with DC 13 and a 2 gp initial cost.",
-      "intro": "This formula uses WE4LAND’s regular one-day crafting process rather than Advanced Alchemy.",
+      "summary": "Crafting DC 13 with an initial cost of 2 gp.",
+      "intro": "A known formula takes one day, including the first craft. Without one, each invention check takes two days. Successful invention yields the item and its formula.",
       "source": "Feedback for Homebrew GitHub Site | Tabletop Projects – Feedback 9",
-      "contentHtml": "\n      \n      <dl class=\"stat-block\">\n        <div class=\"stat-line\"><dt>Formula</dt><dd>Quicksilver Mutagen (Lesser)</dd></div>\n        <div class=\"stat-line\"><dt>Known By</dt><dd>WE4LAND – PU373</dd></div>\n        \n      </dl>\n      <p><a href=\"https://2e.aonprd.com/Equipment.aspx?ID=3319\" target=\"_blank\" rel=\"noreferrer\">Open the corresponding item on Archives of Nethys</a>.</p>\n    \n      <section class=\"rules-subcard crafting-panel\">\n        <p class=\"formula-kicker\">Regular Crafting Formula</p>\n        <h3>Crafting Requirements</h3>\n        <p>Crafting this item requires <strong>1 day</strong>, a workshop, and the appropriate crafting tools.</p>\n        <dl class=\"stat-block crafting-costs\">\n          <div class=\"stat-line\"><dt>Crafting DC</dt><dd>13 (15 from item level, -2 from previous crafting)</dd></div>\n          <div class=\"stat-line\"><dt>Initial Cost</dt><dd>2 gp</dd></div>\n          <div class=\"stat-line\"><dt>Final Cost</dt><dd>2 gp</dd></div>\n          <div class=\"stat-line\"><dt>10% of Initial Cost</dt><dd>0.2 gp</dd></div>\n        </dl>\n        \n    <h3>Crafting Results</h3>\n    <div class=\"table-wrap\">\n      <table>\n        <thead><tr><th>Result</th><th>Consequence</th></tr></thead>\n        <tbody>\n          <tr><td>Critical Failure</td><td>Waste the day. Waste 10% of the initial cost.</td></tr>\n          <tr><td>Failure</td><td>Waste the day. Start over.</td></tr>\n          <tr><td>Success</td><td>Pay the final cost. Make the item.</td></tr>\n          <tr><td>Critical Success</td><td>Reduce the total cost by an amount determined by the GM.</td></tr>\n        </tbody>\n      </table>\n    </div>\n  \n      </section>\n    ",
+      "contentHtml": "\n      \n      <dl class=\"stat-block\">\n        <div class=\"stat-line\"><dt>Formula</dt><dd>Quicksilver Mutagen (Lesser)</dd></div>\n        <div class=\"stat-line\"><dt>Known By</dt><dd>WE4LAND – PU373</dd></div>\n        \n      </dl>\n      <p><a href=\"https://2e.aonprd.com/Equipment.aspx?ID=3319\" target=\"_blank\" rel=\"noreferrer\">Open the corresponding item on Archives of Nethys</a>.</p>\n    \n      <section class=\"rules-subcard crafting-panel\">\n        <p class=\"formula-kicker\">Regular Crafting Formula</p>\n        <h3>Crafting Requirements</h3>\n        <p>With a formula, crafting this item requires <strong>1 day</strong>, a workshop, and the appropriate crafting tools.</p>\n        <dl class=\"stat-block crafting-costs\">\n          <div class=\"stat-line\"><dt>Crafting DC</dt><dd>13 (15 from item level, -2 from previous crafting)</dd></div>\n          <div class=\"stat-line\"><dt>Initial Cost</dt><dd>2 gp</dd></div>\n          <div class=\"stat-line\"><dt>Final Cost</dt><dd>2 gp</dd></div>\n          <div class=\"stat-line\"><dt>10% of Item Cost</dt><dd>0.4 gp</dd></div>\n        </dl>\n        \n    <h3>Crafting Results</h3>\n    <div class=\"table-wrap\">\n      <table>\n        <thead><tr><th>Result</th><th>Consequence</th></tr></thead>\n        <tbody>\n          <tr><td>Critical Failure</td><td>Lose the time spent and 10% of the item's total cost.</td></tr>\n          <tr><td>Failure</td><td>Lose the time spent. Start over.</td></tr>\n          <tr><td>Success</td><td>Pay the final cost. Make the item.</td></tr>\n          <tr><td>Critical Success</td><td>Reduce the total cost by an amount determined by the GM.</td></tr>\n        </tbody>\n      </table>\n    </div>\n  \n      </section>\n    ",
       "cardBadges": [
         "Regular Crafting"
       ],
@@ -1403,7 +1403,7 @@
         "dc": 13,
         "initial": 2,
         "final": 2,
-        "tenPercent": 0.2
+        "tenPercent": 0.4
       },
       "formulaOwners": [
         "WE4LAND"
@@ -1419,10 +1419,10 @@
       "traits": [
         "Formula"
       ],
-      "summary": "A regular crafting formula with DC 13 and a 1.5 gp initial cost.",
-      "intro": "This formula uses WE4LAND’s regular one-day crafting process rather than Advanced Alchemy.",
+      "summary": "Crafting DC 13 with an initial cost of 1.5 gp.",
+      "intro": "A known formula takes one day, including the first craft. Without one, each invention check takes two days. Successful invention yields the item and its formula.",
       "source": "Feedback for Homebrew GitHub Site | Tabletop Projects – Feedback 9",
-      "contentHtml": "\n      \n      <dl class=\"stat-block\">\n        <div class=\"stat-line\"><dt>Formula</dt><dd>Smoke Ball (Lesser)</dd></div>\n        <div class=\"stat-line\"><dt>Known By</dt><dd>WE4LAND – PU373</dd></div>\n        \n      </dl>\n      <p><a href=\"https://2e.aonprd.com/Equipment.aspx?ID=3360\" target=\"_blank\" rel=\"noreferrer\">Open the corresponding item on Archives of Nethys</a>.</p>\n    \n      <section class=\"rules-subcard crafting-panel\">\n        <p class=\"formula-kicker\">Regular Crafting Formula</p>\n        <h3>Crafting Requirements</h3>\n        <p>Crafting this item requires <strong>1 day</strong>, a workshop, and the appropriate crafting tools.</p>\n        <dl class=\"stat-block crafting-costs\">\n          <div class=\"stat-line\"><dt>Crafting DC</dt><dd>13 (15 from item level, -2 from previous crafting)</dd></div>\n          <div class=\"stat-line\"><dt>Initial Cost</dt><dd>1.5 gp</dd></div>\n          <div class=\"stat-line\"><dt>Final Cost</dt><dd>1.5 gp</dd></div>\n          <div class=\"stat-line\"><dt>10% of Initial Cost</dt><dd>0.15 gp</dd></div>\n        </dl>\n        \n    <h3>Crafting Results</h3>\n    <div class=\"table-wrap\">\n      <table>\n        <thead><tr><th>Result</th><th>Consequence</th></tr></thead>\n        <tbody>\n          <tr><td>Critical Failure</td><td>Waste the day. Waste 10% of the initial cost.</td></tr>\n          <tr><td>Failure</td><td>Waste the day. Start over.</td></tr>\n          <tr><td>Success</td><td>Pay the final cost. Make the item.</td></tr>\n          <tr><td>Critical Success</td><td>Reduce the total cost by an amount determined by the GM.</td></tr>\n        </tbody>\n      </table>\n    </div>\n  \n      </section>\n    ",
+      "contentHtml": "\n      \n      <dl class=\"stat-block\">\n        <div class=\"stat-line\"><dt>Formula</dt><dd>Smoke Ball (Lesser)</dd></div>\n        <div class=\"stat-line\"><dt>Known By</dt><dd>WE4LAND – PU373</dd></div>\n        \n      </dl>\n      <p><a href=\"https://2e.aonprd.com/Equipment.aspx?ID=3360\" target=\"_blank\" rel=\"noreferrer\">Open the corresponding item on Archives of Nethys</a>.</p>\n    \n      <section class=\"rules-subcard crafting-panel\">\n        <p class=\"formula-kicker\">Regular Crafting Formula</p>\n        <h3>Crafting Requirements</h3>\n        <p>With a formula, crafting this item requires <strong>1 day</strong>, a workshop, and the appropriate crafting tools.</p>\n        <dl class=\"stat-block crafting-costs\">\n          <div class=\"stat-line\"><dt>Crafting DC</dt><dd>13 (15 from item level, -2 from previous crafting)</dd></div>\n          <div class=\"stat-line\"><dt>Initial Cost</dt><dd>1.5 gp</dd></div>\n          <div class=\"stat-line\"><dt>Final Cost</dt><dd>1.5 gp</dd></div>\n          <div class=\"stat-line\"><dt>10% of Item Cost</dt><dd>0.3 gp</dd></div>\n        </dl>\n        \n    <h3>Crafting Results</h3>\n    <div class=\"table-wrap\">\n      <table>\n        <thead><tr><th>Result</th><th>Consequence</th></tr></thead>\n        <tbody>\n          <tr><td>Critical Failure</td><td>Lose the time spent and 10% of the item's total cost.</td></tr>\n          <tr><td>Failure</td><td>Lose the time spent. Start over.</td></tr>\n          <tr><td>Success</td><td>Pay the final cost. Make the item.</td></tr>\n          <tr><td>Critical Success</td><td>Reduce the total cost by an amount determined by the GM.</td></tr>\n        </tbody>\n      </table>\n    </div>\n  \n      </section>\n    ",
       "cardBadges": [
         "Regular Crafting"
       ],
@@ -1431,7 +1431,7 @@
         "dc": 13,
         "initial": 1.5,
         "final": 1.5,
-        "tenPercent": 0.15
+        "tenPercent": 0.3
       },
       "formulaOwners": [
         "WE4LAND"
@@ -1447,10 +1447,10 @@
       "traits": [
         "Formula"
       ],
-      "summary": "A regular crafting formula with DC 13 and a 1.5 gp initial cost.",
-      "intro": "This formula uses WE4LAND’s regular one-day crafting process rather than Advanced Alchemy.",
+      "summary": "Crafting DC 13 with an initial cost of 1.5 gp.",
+      "intro": "A known formula takes one day, including the first craft. Without one, each invention check takes two days. Successful invention yields the item and its formula.",
       "source": "Feedback for Homebrew GitHub Site | Tabletop Projects – Feedback 9",
-      "contentHtml": "\n      \n      <dl class=\"stat-block\">\n        <div class=\"stat-line\"><dt>Formula</dt><dd>Non-Lethal Ammunition</dd></div>\n        <div class=\"stat-line\"><dt>Known By</dt><dd>WE4LAND – PU373</dd></div>\n        <div class=\"stat-line\"><dt>Item Entry</dt><dd><a href=\"#entry/non-lethal-ammunition\">Non-Lethal Ammunition</a></dd></div>\n      </dl>\n      \n    \n      <section class=\"rules-subcard crafting-panel\">\n        <p class=\"formula-kicker\">Regular Crafting Formula</p>\n        <h3>Crafting Requirements</h3>\n        <p>Crafting this item requires <strong>1 day</strong>, a workshop, and the appropriate crafting tools.</p>\n        <dl class=\"stat-block crafting-costs\">\n          <div class=\"stat-line\"><dt>Crafting DC</dt><dd>13 (15 from item level, -2 from previous crafting)</dd></div>\n          <div class=\"stat-line\"><dt>Initial Cost</dt><dd>1.5 gp</dd></div>\n          <div class=\"stat-line\"><dt>Final Cost</dt><dd>1.5 gp</dd></div>\n          <div class=\"stat-line\"><dt>10% of Initial Cost</dt><dd>0.15 gp</dd></div>\n        </dl>\n        \n    <h3>Crafting Results</h3>\n    <div class=\"table-wrap\">\n      <table>\n        <thead><tr><th>Result</th><th>Consequence</th></tr></thead>\n        <tbody>\n          <tr><td>Critical Failure</td><td>Waste the day. Waste 10% of the initial cost.</td></tr>\n          <tr><td>Failure</td><td>Waste the day. Start over.</td></tr>\n          <tr><td>Success</td><td>Pay the final cost. Make the item.</td></tr>\n          <tr><td>Critical Success</td><td>Reduce the total cost by an amount determined by the GM.</td></tr>\n        </tbody>\n      </table>\n    </div>\n  \n      </section>\n    ",
+      "contentHtml": "\n      \n      <dl class=\"stat-block\">\n        <div class=\"stat-line\"><dt>Formula</dt><dd>Non-Lethal Ammunition</dd></div>\n        <div class=\"stat-line\"><dt>Known By</dt><dd>WE4LAND – PU373</dd></div>\n        <div class=\"stat-line\"><dt>Item Entry</dt><dd><a href=\"#entry/non-lethal-ammunition\">Non-Lethal Ammunition</a></dd></div>\n      </dl>\n      \n    \n      <section class=\"rules-subcard crafting-panel\">\n        <p class=\"formula-kicker\">Regular Crafting Formula</p>\n        <h3>Crafting Requirements</h3>\n        <p>With a formula, crafting this item requires <strong>1 day</strong>, a workshop, and the appropriate crafting tools.</p>\n        <dl class=\"stat-block crafting-costs\">\n          <div class=\"stat-line\"><dt>Crafting DC</dt><dd>13 (15 from item level, -2 from previous crafting)</dd></div>\n          <div class=\"stat-line\"><dt>Initial Cost</dt><dd>1.5 gp</dd></div>\n          <div class=\"stat-line\"><dt>Final Cost</dt><dd>1.5 gp</dd></div>\n          <div class=\"stat-line\"><dt>10% of Item Cost</dt><dd>0.3 gp</dd></div>\n        </dl>\n        \n    <h3>Crafting Results</h3>\n    <div class=\"table-wrap\">\n      <table>\n        <thead><tr><th>Result</th><th>Consequence</th></tr></thead>\n        <tbody>\n          <tr><td>Critical Failure</td><td>Lose the time spent and 10% of the item's total cost.</td></tr>\n          <tr><td>Failure</td><td>Lose the time spent. Start over.</td></tr>\n          <tr><td>Success</td><td>Pay the final cost. Make the item.</td></tr>\n          <tr><td>Critical Success</td><td>Reduce the total cost by an amount determined by the GM.</td></tr>\n        </tbody>\n      </table>\n    </div>\n  \n      </section>\n    ",
       "cardBadges": [
         "Regular Crafting"
       ],
@@ -1459,7 +1459,7 @@
         "dc": 13,
         "initial": 1.5,
         "final": 1.5,
-        "tenPercent": 0.15
+        "tenPercent": 0.3
       },
       "formulaOwners": [
         "WE4LAND"
@@ -1467,27 +1467,27 @@
     },
     {
       "id": "formula-antler-ammunition",
-      "title": "Antler Ammunition",
+      "title": "Antler Bullet",
       "category": "Formulae",
       "typeLabel": "Formula",
-      "levelLabel": "Crafting DC 16",
-      "headingLabel": "Crafting DC 16",
+      "levelLabel": "Crafting DC 14",
+      "headingLabel": "Crafting DC 14",
       "traits": [
         "Formula"
       ],
-      "summary": "A regular crafting formula with DC 16 and a 3.5 gp initial cost.",
-      "intro": "This formula uses WE4LAND’s regular one-day crafting process rather than Advanced Alchemy.",
+      "summary": "Crafting DC 14 with an initial cost of 3.5 gp.",
+      "intro": "A known formula takes one day, including the first craft. Without one, each invention check takes two days. Successful invention yields the item and its formula.",
       "source": "Feedback for Homebrew GitHub Site | Tabletop Projects – Feedback 9",
-      "contentHtml": "\n      \n      <dl class=\"stat-block\">\n        <div class=\"stat-line\"><dt>Formula</dt><dd>Antler Ammunition</dd></div>\n        <div class=\"stat-line\"><dt>Known By</dt><dd>WE4LAND – PU373</dd></div>\n        <div class=\"stat-line\"><dt>Item Entry</dt><dd><a href=\"#entry/antler-ammunition\">Antler Ammunition</a></dd></div>\n      </dl>\n      \n    \n      <section class=\"rules-subcard crafting-panel\">\n        <p class=\"formula-kicker\">Regular Crafting Formula</p>\n        <h3>Crafting Requirements</h3>\n        <p>Crafting this item requires <strong>1 day</strong>, a workshop, and the appropriate crafting tools.</p>\n        <dl class=\"stat-block crafting-costs\">\n          <div class=\"stat-line\"><dt>Crafting DC</dt><dd>16 (16 from item level)</dd></div>\n          <div class=\"stat-line\"><dt>Initial Cost</dt><dd>3.5 gp</dd></div>\n          <div class=\"stat-line\"><dt>Final Cost</dt><dd>3.5 gp</dd></div>\n          <div class=\"stat-line\"><dt>10% of Initial Cost</dt><dd>0.35 gp</dd></div>\n        </dl>\n        \n    <h3>Crafting Results</h3>\n    <div class=\"table-wrap\">\n      <table>\n        <thead><tr><th>Result</th><th>Consequence</th></tr></thead>\n        <tbody>\n          <tr><td>Critical Failure</td><td>Waste the day. Waste 10% of the initial cost.</td></tr>\n          <tr><td>Failure</td><td>Waste the day. Start over.</td></tr>\n          <tr><td>Success</td><td>Pay the final cost. Make the item.</td></tr>\n          <tr><td>Critical Success</td><td>Reduce the total cost by an amount determined by the GM.</td></tr>\n        </tbody>\n      </table>\n    </div>\n  \n      </section>\n    ",
+      "contentHtml": "\n      \n      <dl class=\"stat-block\">\n        <div class=\"stat-line\"><dt>Formula</dt><dd>Antler Bullet</dd></div>\n        <div class=\"stat-line\"><dt>Known By</dt><dd>WE4LAND – PU373</dd></div>\n        <div class=\"stat-line\"><dt>Item Entry</dt><dd><a href=\"#entry/antler-ammunition\">Antler Bullet</a></dd></div>\n      </dl>\n      \n    \n      <section class=\"rules-subcard crafting-panel\">\n        <p class=\"formula-kicker\">Regular Crafting Formula</p>\n        <h3>Crafting Requirements</h3>\n        <p>With a formula, crafting this item requires <strong>1 day</strong>, a workshop, and the appropriate crafting tools.</p>\n        <dl class=\"stat-block crafting-costs\">\n          <div class=\"stat-line\"><dt>Crafting DC</dt><dd>14 (16 from item level, -2 from previous crafting)</dd></div>\n          <div class=\"stat-line\"><dt>Initial Cost</dt><dd>3.5 gp</dd></div>\n          <div class=\"stat-line\"><dt>Final Cost</dt><dd>3.5 gp</dd></div>\n          <div class=\"stat-line\"><dt>10% of Item Cost</dt><dd>0.7 gp</dd></div>\n        </dl>\n        \n    <p>Costs are per bullet. A manticore spine covers one initial payment. Gold or equivalent materials can replace it. Craft up to four together.</p><h3>Crafting Results</h3>\n    <div class=\"table-wrap\">\n      <table>\n        <thead><tr><th>Result</th><th>Consequence</th></tr></thead>\n        <tbody>\n          <tr><td>Critical Failure</td><td>Lose the time spent and 10% of the item's total cost.</td></tr>\n          <tr><td>Failure</td><td>Lose the time spent. Start over.</td></tr>\n          <tr><td>Success</td><td>Pay the final cost. Make the item.</td></tr>\n          <tr><td>Critical Success</td><td>Reduce the total cost by an amount determined by the GM.</td></tr>\n        </tbody>\n      </table>\n    </div>\n  \n      </section>\n    ",
       "cardBadges": [
         "Regular Crafting"
       ],
       "regularCrafting": true,
       "crafting": {
-        "dc": 16,
+        "dc": 14,
         "initial": 3.5,
         "final": 3.5,
-        "tenPercent": 0.35
+        "tenPercent": 0.7
       },
       "formulaOwners": [
         "WE4LAND"
@@ -1530,12 +1530,12 @@
         "dc": 13,
         "initial": 5,
         "final": 5,
-        "tenPercent": 1
+        "tenPercent": 1.0
       },
       "summary": "Ritsa’s regular crafting formula for a Creepy-Crawly Crock, with a crafting DC of 13.",
       "intro": "A regular crafting formula known by Ritsa.",
       "source": "Feedback for Homebrew GitHub Site | Tabletop Projects – Feedback 9",
-      "contentHtml": "\n      \n      <dl class=\"stat-block\">\n        <div class=\"stat-line\"><dt>Formula</dt><dd>Creepy-Crawly Crock</dd></div>\n        <div class=\"stat-line\"><dt>Known By</dt><dd>Ritsa</dd></div>\n        <div class=\"stat-line\"><dt>Item Entry</dt><dd><a href=\"#entry/creepy-crawly-crock\">Creepy-Crawly Crock</a></dd></div>\n      </dl>\n    \n      <section class=\"rules-subcard crafting-panel\">\n        <p class=\"formula-kicker\">Regular Crafting Formula</p>\n        <h3>Crafting Requirements</h3>\n        <p>Crafting this item requires <strong>1 day</strong>, a workshop, and the appropriate crafting tools.</p>\n        <dl class=\"stat-block crafting-costs\">\n          <div class=\"stat-line\"><dt>Crafting DC</dt><dd>13 (13 from item level)</dd></div>\n          <div class=\"stat-line\"><dt>Initial Cost</dt><dd>5 gp</dd></div>\n          <div class=\"stat-line\"><dt>Final Cost</dt><dd>5 gp</dd></div>\n          <div class=\"stat-line\"><dt>10% of Initial Cost</dt><dd>1 gp</dd></div>\n        </dl>\n        \n    <h3>Crafting Results</h3>\n    <div class=\"table-wrap\">\n      <table>\n        <thead><tr><th>Result</th><th>Consequence</th></tr></thead>\n        <tbody>\n          <tr><td>Critical Failure</td><td>Waste the day. Waste 10% of the initial cost.</td></tr>\n          <tr><td>Failure</td><td>Waste the day. Start over.</td></tr>\n          <tr><td>Success</td><td>Pay the final cost. Make the item.</td></tr>\n          <tr><td>Critical Success</td><td>Reduce the total cost by an amount determined by the GM.</td></tr>\n        </tbody>\n      </table>\n    </div>\n  \n      </section>\n    "
+      "contentHtml": "\n      \n      <dl class=\"stat-block\">\n        <div class=\"stat-line\"><dt>Formula</dt><dd>Creepy-Crawly Crock</dd></div>\n        <div class=\"stat-line\"><dt>Known By</dt><dd>Ritsa</dd></div>\n        <div class=\"stat-line\"><dt>Item Entry</dt><dd><a href=\"#entry/creepy-crawly-crock\">Creepy-Crawly Crock</a></dd></div>\n      </dl>\n    \n      <section class=\"rules-subcard crafting-panel\">\n        <p class=\"formula-kicker\">Regular Crafting Formula</p>\n        <h3>Crafting Requirements</h3>\n        <p>Crafting this item requires <strong>1 day</strong>, a workshop, and the appropriate crafting tools.</p>\n        <dl class=\"stat-block crafting-costs\">\n          <div class=\"stat-line\"><dt>Crafting DC</dt><dd>13 (13 from item level)</dd></div>\n          <div class=\"stat-line\"><dt>Initial Cost</dt><dd>5 gp</dd></div>\n          <div class=\"stat-line\"><dt>Final Cost</dt><dd>5 gp</dd></div>\n          <div class=\"stat-line\"><dt>10% of Item Cost</dt><dd>1 gp</dd></div>\n        </dl>\n        \n    <h3>Crafting Results</h3>\n    <div class=\"table-wrap\">\n      <table>\n        <thead><tr><th>Result</th><th>Consequence</th></tr></thead>\n        <tbody>\n          <tr><td>Critical Failure</td><td>Lose the time spent and 10% of the item's total cost.</td></tr>\n          <tr><td>Failure</td><td>Lose the time spent. Start over.</td></tr>\n          <tr><td>Success</td><td>Pay the final cost. Make the item.</td></tr>\n          <tr><td>Critical Success</td><td>Reduce the total cost by an amount determined by the GM.</td></tr>\n        </tbody>\n      </table>\n    </div>\n  \n      </section>\n    "
     },
     {
       "id": "house-rules-players",
@@ -1783,18 +1783,18 @@
       "traits": [
         "Formula"
       ],
-      "summary": "A regular crafting formula with DC 23 and a 18 gp initial cost.",
-      "intro": "This formula uses WE4LAND’s regular one-day crafting process rather than Advanced Alchemy.",
+      "summary": "Future project. Crafting DC 23 with an initial cost of 17.5 gp.",
+      "intro": "A known formula takes one day, including the first craft. Without one, each invention check takes two days. Successful invention yields the item and its formula.",
       "source": "Feedback for Homebrew GitHub Site | Tabletop Projects – Feedback 9",
-      "contentHtml": "\n      <dl class=\"stat-block\">\n        <div class=\"stat-line\"><dt>Formula</dt><dd>Automaton's Flamethrower</dd></div>\n        <div class=\"stat-line\"><dt>Known By</dt><dd>WE4LAND – PU373</dd></div>\n        <div class=\"stat-line\"><dt>Item Entry</dt><dd><a href=\"#entry/automatons-flamethrower\">Automaton's Flamethrower</a></dd></div>\n      </dl>\n      \n      <section class=\"rules-subcard crafting-panel\">\n        <p class=\"formula-kicker\">Regular Crafting Formula</p>\n        <h3>Crafting Requirements</h3>\n        <p>Crafting this item requires <strong>1 day</strong>, a workshop, and the appropriate crafting tools.</p>\n        <dl class=\"stat-block crafting-costs\">\n          <div class=\"stat-line\"><dt>Crafting DC</dt><dd>23 (18 from item level, +5 from rare)</dd></div>\n          <div class=\"stat-line\"><dt>Initial Cost</dt><dd>18 gp</dd></div>\n          <div class=\"stat-line\"><dt>Final Cost</dt><dd>18 gp</dd></div>\n          <div class=\"stat-line\"><dt>10% of Item Cost</dt><dd>3.5 gp</dd></div>\n        </dl>\n        <h3>Crafting Results</h3>\n        <div class=\"table-wrap\">\n          <table>\n            <thead><tr><th>Result</th><th>Consequence</th></tr></thead>\n            <tbody>\n              <tr><td>Critical Failure</td><td>Waste the day. Waste 10% of the item's total cost.</td></tr>\n              <tr><td>Failure</td><td>Waste the day. Start over.</td></tr>\n              <tr><td>Success</td><td>Pay the final cost. Make the item.</td></tr>\n              <tr><td>Critical Success</td><td>Reduce the total cost by an amount determined by the GM.</td></tr>\n            </tbody>\n          </table>\n        </div>\n      </section>\n    ",
+      "contentHtml": "\n      <dl class=\"stat-block\">\n        <div class=\"stat-line\"><dt>Formula</dt><dd>Automaton's Flamethrower</dd></div>\n        <div class=\"stat-line\"><dt>Project for</dt><dd>WE4LAND – PU373</dd></div>\n        <div class=\"stat-line\"><dt>Item Entry</dt><dd><a href=\"#entry/automatons-flamethrower\">Automaton's Flamethrower</a></dd></div>\n      </dl>\n      \n      <section class=\"rules-subcard crafting-panel\">\n        <p class=\"formula-kicker\">Regular Crafting Formula</p>\n        <h3>Future Project</h3><p>First DC 23. After a successful craft, use DC 21.</p>\n        <p>With a formula, crafting this item requires <strong>1 day</strong>, a workshop, and the appropriate crafting tools.</p>\n        <dl class=\"stat-block crafting-costs\">\n          <div class=\"stat-line\"><dt>Crafting DC</dt><dd>23 (18 from item level, +5 from rare)</dd></div>\n          <div class=\"stat-line\"><dt>Initial Cost</dt><dd>17.5 gp</dd></div>\n          <div class=\"stat-line\"><dt>Final Cost</dt><dd>17.5 gp</dd></div>\n          <div class=\"stat-line\"><dt>10% of Item Cost</dt><dd>3.5 gp</dd></div>\n        </dl>\n        <h3>Crafting Results</h3>\n        <div class=\"table-wrap\">\n          <table>\n            <thead><tr><th>Result</th><th>Consequence</th></tr></thead>\n            <tbody>\n              <tr><td>Critical Failure</td><td>Lose the time spent and 10% of the item's total cost.</td></tr>\n              <tr><td>Failure</td><td>Lose the time spent. Start over.</td></tr>\n              <tr><td>Success</td><td>Pay the final cost. Make the item.</td></tr>\n              <tr><td>Critical Success</td><td>Reduce the total cost by an amount determined by the GM.</td></tr>\n            </tbody>\n          </table>\n        </div>\n      </section>\n    ",
       "cardBadges": [
         "Regular Crafting"
       ],
       "regularCrafting": true,
       "crafting": {
         "dc": 23,
-        "initial": 18,
-        "final": 18,
+        "initial": 17.5,
+        "final": 17.5,
         "tenPercent": 3.5
       },
       "formulaOwners": [
@@ -1806,21 +1806,21 @@
       "title": "Flare Cartridge",
       "category": "Formulae",
       "typeLabel": "Formula",
-      "levelLabel": "Crafting DC 20",
-      "headingLabel": "Crafting DC 20",
+      "levelLabel": "Crafting DC 18",
+      "headingLabel": "Crafting DC 18",
       "traits": [
         "Formula"
       ],
-      "summary": "A regular crafting formula with DC 20 and a 2 gp initial cost.",
-      "intro": "This formula uses WE4LAND’s regular one-day crafting process rather than Advanced Alchemy.",
+      "summary": "Crafting DC 18 with an initial cost of 2 gp.",
+      "intro": "A known formula takes one day, including the first craft. Without one, each invention check takes two days. Successful invention yields the item and its formula.",
       "source": "Feedback for Homebrew GitHub Site | Tabletop Projects – Feedback 9",
-      "contentHtml": "\n      <dl class=\"stat-block\">\n        <div class=\"stat-line\"><dt>Formula</dt><dd>Flare Cartridge</dd></div>\n        <div class=\"stat-line\"><dt>Known By</dt><dd>WE4LAND – PU373</dd></div>\n        <div class=\"stat-line\"><dt>Item Entry</dt><dd><a href=\"#entry/flare-cartridge\">Flare Cartridge</a></dd></div>\n      </dl>\n      \n      <section class=\"rules-subcard crafting-panel\">\n        <p class=\"formula-kicker\">Regular Crafting Formula</p>\n        <h3>Crafting Requirements</h3>\n        <p>Crafting this item requires <strong>1 day</strong>, a workshop, and the appropriate crafting tools.</p>\n        <dl class=\"stat-block crafting-costs\">\n          <div class=\"stat-line\"><dt>Crafting DC</dt><dd>20 (15 from item level, +5 from rare)</dd></div>\n          <div class=\"stat-line\"><dt>Initial Cost</dt><dd>2 gp</dd></div>\n          <div class=\"stat-line\"><dt>Final Cost</dt><dd>2 gp</dd></div>\n          <div class=\"stat-line\"><dt>10% of Item Cost</dt><dd>0.4 gp</dd></div>\n        </dl>\n        <h3>Crafting Results</h3>\n        <div class=\"table-wrap\">\n          <table>\n            <thead><tr><th>Result</th><th>Consequence</th></tr></thead>\n            <tbody>\n              <tr><td>Critical Failure</td><td>Waste the day. Waste 10% of the item's total cost.</td></tr>\n              <tr><td>Failure</td><td>Waste the day. Start over.</td></tr>\n              <tr><td>Success</td><td>Pay the final cost. Make the item.</td></tr>\n              <tr><td>Critical Success</td><td>Reduce the total cost by an amount determined by the GM.</td></tr>\n            </tbody>\n          </table>\n        </div>\n      </section>\n    ",
+      "contentHtml": "\n      <dl class=\"stat-block\">\n        <div class=\"stat-line\"><dt>Formula</dt><dd>Flare Cartridge</dd></div>\n        <div class=\"stat-line\"><dt>Known By</dt><dd>WE4LAND – PU373</dd></div>\n        <div class=\"stat-line\"><dt>Item Entry</dt><dd><a href=\"#entry/flare-cartridge\">Flare Cartridge</a></dd></div>\n      </dl>\n      \n      <section class=\"rules-subcard crafting-panel\">\n        <p class=\"formula-kicker\">Regular Crafting Formula</p>\n        <h3>Crafting Requirements</h3>\n        <p>With a formula, crafting this item requires <strong>1 day</strong>, a workshop, and the appropriate crafting tools.</p>\n        <dl class=\"stat-block crafting-costs\">\n          <div class=\"stat-line\"><dt>Crafting DC</dt><dd>18 (15 from item level, +5 from rare, -2 from previous crafting)</dd></div>\n          <div class=\"stat-line\"><dt>Initial Cost</dt><dd>2 gp</dd></div>\n          <div class=\"stat-line\"><dt>Final Cost</dt><dd>2 gp</dd></div>\n          <div class=\"stat-line\"><dt>10% of Item Cost</dt><dd>0.4 gp</dd></div>\n        </dl>\n        <h3>Crafting Results</h3>\n        <div class=\"table-wrap\">\n          <table>\n            <thead><tr><th>Result</th><th>Consequence</th></tr></thead>\n            <tbody>\n              <tr><td>Critical Failure</td><td>Lose the time spent and 10% of the item's total cost.</td></tr>\n              <tr><td>Failure</td><td>Lose the time spent. Start over.</td></tr>\n              <tr><td>Success</td><td>Pay the final cost. Make the item.</td></tr>\n              <tr><td>Critical Success</td><td>Reduce the total cost by an amount determined by the GM.</td></tr>\n            </tbody>\n          </table>\n        </div>\n      </section>\n    ",
       "cardBadges": [
         "Regular Crafting"
       ],
       "regularCrafting": true,
       "crafting": {
-        "dc": 20,
+        "dc": 18,
         "initial": 2,
         "final": 2,
         "tenPercent": 0.4
@@ -1839,10 +1839,10 @@
       "traits": [
         "Formula"
       ],
-      "summary": "A regular crafting formula with DC 20 and a 1.5 gp initial cost.",
-      "intro": "This formula uses WE4LAND’s regular one-day crafting process rather than Advanced Alchemy.",
+      "summary": "In development. Crafting DC 20 with an initial cost of 1.5 gp.",
+      "intro": "A known formula takes one day, including the first craft. Without one, each invention check takes two days. Successful invention yields the item and its formula.",
       "source": "Feedback for Homebrew GitHub Site | Tabletop Projects – Feedback 9",
-      "contentHtml": "\n      <dl class=\"stat-block\">\n        <div class=\"stat-line\"><dt>Formula</dt><dd>Flare Pistol</dd></div>\n        <div class=\"stat-line\"><dt>Known By</dt><dd>WE4LAND – PU373</dd></div>\n        <div class=\"stat-line\"><dt>Item Entry</dt><dd><a href=\"#entry/flare-pistol\">Flare Pistol</a></dd></div>\n      </dl>\n      \n      <section class=\"rules-subcard crafting-panel\">\n        <p class=\"formula-kicker\">Regular Crafting Formula</p>\n        <h3>Crafting Requirements</h3>\n        <p>Crafting this item requires <strong>1 day</strong>, a workshop, and the appropriate crafting tools.</p>\n        <dl class=\"stat-block crafting-costs\">\n          <div class=\"stat-line\"><dt>Crafting DC</dt><dd>20 (15 from item level, +5 from rare)</dd></div>\n          <div class=\"stat-line\"><dt>Initial Cost</dt><dd>1.5 gp</dd></div>\n          <div class=\"stat-line\"><dt>Final Cost</dt><dd>1.5 gp</dd></div>\n          <div class=\"stat-line\"><dt>10% of Item Cost</dt><dd>0.3 gp</dd></div>\n        </dl>\n        <h3>Crafting Results</h3>\n        <div class=\"table-wrap\">\n          <table>\n            <thead><tr><th>Result</th><th>Consequence</th></tr></thead>\n            <tbody>\n              <tr><td>Critical Failure</td><td>Waste the day. Waste 10% of the item's total cost.</td></tr>\n              <tr><td>Failure</td><td>Waste the day. Start over.</td></tr>\n              <tr><td>Success</td><td>Pay the final cost. Make the item.</td></tr>\n              <tr><td>Critical Success</td><td>Reduce the total cost by an amount determined by the GM.</td></tr>\n            </tbody>\n          </table>\n        </div>\n      </section>\n    ",
+      "contentHtml": "\n      <dl class=\"stat-block\">\n        <div class=\"stat-line\"><dt>Formula</dt><dd>Flare Pistol</dd></div>\n        <div class=\"stat-line\"><dt>Project for</dt><dd>WE4LAND – PU373</dd></div>\n        <div class=\"stat-line\"><dt>Item Entry</dt><dd><a href=\"#entry/flare-pistol\">Flare Pistol</a></dd></div>\n      </dl>\n      \n      <section class=\"rules-subcard crafting-panel\">\n        <p class=\"formula-kicker\">Regular Crafting Formula</p>\n        <h3>Future Project</h3><p>First DC 20. After a successful craft, use DC 18.</p>\n        <p>With a formula, crafting this item requires <strong>1 day</strong>, a workshop, and the appropriate crafting tools.</p>\n        <dl class=\"stat-block crafting-costs\">\n          <div class=\"stat-line\"><dt>Crafting DC</dt><dd>20 (15 from item level, +5 from rare)</dd></div>\n          <div class=\"stat-line\"><dt>Initial Cost</dt><dd>1.5 gp</dd></div>\n          <div class=\"stat-line\"><dt>Final Cost</dt><dd>1.5 gp</dd></div>\n          <div class=\"stat-line\"><dt>10% of Item Cost</dt><dd>0.3 gp</dd></div>\n        </dl>\n        <h3>Crafting Results</h3>\n        <div class=\"table-wrap\">\n          <table>\n            <thead><tr><th>Result</th><th>Consequence</th></tr></thead>\n            <tbody>\n              <tr><td>Critical Failure</td><td>Lose the time spent and 10% of the item's total cost.</td></tr>\n              <tr><td>Failure</td><td>Lose the time spent. Start over.</td></tr>\n              <tr><td>Success</td><td>Pay the final cost. Make the item.</td></tr>\n              <tr><td>Critical Success</td><td>Reduce the total cost by an amount determined by the GM.</td></tr>\n            </tbody>\n          </table>\n        </div>\n      </section>\n    ",
       "cardBadges": [
         "Regular Crafting"
       ],
@@ -1867,10 +1867,10 @@
       "traits": [
         "Formula"
       ],
-      "summary": "A regular crafting formula with DC 21 and a 12.5 gp initial cost.",
-      "intro": "This formula uses WE4LAND’s regular one-day crafting process rather than Advanced Alchemy.",
+      "summary": "Future project. Crafting DC 21 with an initial cost of 12.5 gp.",
+      "intro": "A known formula takes one day, including the first craft. Without one, each invention check takes two days. Successful invention yields the item and its formula.",
       "source": "Feedback for Homebrew GitHub Site | Tabletop Projects – Feedback 9",
-      "contentHtml": "\n      <dl class=\"stat-block\">\n        <div class=\"stat-line\"><dt>Formula</dt><dd>Galvanic Derringer</dd></div>\n        <div class=\"stat-line\"><dt>Known By</dt><dd>WE4LAND – PU373</dd></div>\n        <div class=\"stat-line\"><dt>Item Entry</dt><dd><a href=\"#entry/galvanic-derringer\">Galvanic Derringer</a></dd></div>\n      </dl>\n      \n      <section class=\"rules-subcard crafting-panel\">\n        <p class=\"formula-kicker\">Regular Crafting Formula</p>\n        <h3>Crafting Requirements</h3>\n        <p>Crafting this item requires <strong>1 day</strong>, a workshop, and the appropriate crafting tools.</p>\n        <dl class=\"stat-block crafting-costs\">\n          <div class=\"stat-line\"><dt>Crafting DC</dt><dd>21 (16 from item level, +5 from rare)</dd></div>\n          <div class=\"stat-line\"><dt>Initial Cost</dt><dd>12.5 gp</dd></div>\n          <div class=\"stat-line\"><dt>Final Cost</dt><dd>12.5 gp</dd></div>\n          <div class=\"stat-line\"><dt>10% of Item Cost</dt><dd>2.5 gp</dd></div>\n        </dl>\n        <h3>Crafting Results</h3>\n        <div class=\"table-wrap\">\n          <table>\n            <thead><tr><th>Result</th><th>Consequence</th></tr></thead>\n            <tbody>\n              <tr><td>Critical Failure</td><td>Waste the day. Waste 10% of the item's total cost.</td></tr>\n              <tr><td>Failure</td><td>Waste the day. Start over.</td></tr>\n              <tr><td>Success</td><td>Pay the final cost. Make the item.</td></tr>\n              <tr><td>Critical Success</td><td>Reduce the total cost by an amount determined by the GM.</td></tr>\n            </tbody>\n          </table>\n        </div>\n      </section>\n    ",
+      "contentHtml": "\n      <dl class=\"stat-block\">\n        <div class=\"stat-line\"><dt>Formula</dt><dd>Galvanic Derringer</dd></div>\n        <div class=\"stat-line\"><dt>Project for</dt><dd>WE4LAND – PU373</dd></div>\n        <div class=\"stat-line\"><dt>Item Entry</dt><dd><a href=\"#entry/galvanic-derringer\">Galvanic Derringer</a></dd></div>\n      </dl>\n      \n      <section class=\"rules-subcard crafting-panel\">\n        <p class=\"formula-kicker\">Regular Crafting Formula</p>\n        <h3>Future Project</h3><p>First DC 21. After a successful craft, use DC 19.</p>\n        <p>With a formula, crafting this item requires <strong>1 day</strong>, a workshop, and the appropriate crafting tools.</p>\n        <dl class=\"stat-block crafting-costs\">\n          <div class=\"stat-line\"><dt>Crafting DC</dt><dd>21 (16 from item level, +5 from rare)</dd></div>\n          <div class=\"stat-line\"><dt>Initial Cost</dt><dd>12.5 gp</dd></div>\n          <div class=\"stat-line\"><dt>Final Cost</dt><dd>12.5 gp</dd></div>\n          <div class=\"stat-line\"><dt>10% of Item Cost</dt><dd>2.5 gp</dd></div>\n        </dl>\n        <h3>Crafting Results</h3>\n        <div class=\"table-wrap\">\n          <table>\n            <thead><tr><th>Result</th><th>Consequence</th></tr></thead>\n            <tbody>\n              <tr><td>Critical Failure</td><td>Lose the time spent and 10% of the item's total cost.</td></tr>\n              <tr><td>Failure</td><td>Lose the time spent. Start over.</td></tr>\n              <tr><td>Success</td><td>Pay the final cost. Make the item.</td></tr>\n              <tr><td>Critical Success</td><td>Reduce the total cost by an amount determined by the GM.</td></tr>\n            </tbody>\n          </table>\n        </div>\n      </section>\n    ",
       "cardBadges": [
         "Regular Crafting"
       ],
@@ -1895,10 +1895,10 @@
       "traits": [
         "Formula"
       ],
-      "summary": "A regular crafting formula with DC 19 and a 10 gp initial cost.",
-      "intro": "This formula uses WE4LAND’s regular one-day crafting process rather than Advanced Alchemy.",
+      "summary": "Crafting DC 19 with an initial cost of 10 gp.",
+      "intro": "A known formula takes one day, including the first craft. Without one, each invention check takes two days. Successful invention yields the item and its formula.",
       "source": "Feedback for Homebrew GitHub Site | Tabletop Projects – Feedback 9",
-      "contentHtml": "\n      <dl class=\"stat-block\">\n        <div class=\"stat-line\"><dt>Formula</dt><dd>Rebel's Revolver</dd></div>\n        <div class=\"stat-line\"><dt>Known By</dt><dd>WE4LAND – PU373</dd></div>\n        <div class=\"stat-line\"><dt>Item Entry</dt><dd><a href=\"#entry/rebels-revolver-restored\">Rebel's Revolver, Restored</a></dd></div>\n      </dl>\n      \n      <section class=\"rules-subcard crafting-panel\">\n        <p class=\"formula-kicker\">Regular Crafting Formula</p>\n        <h3>Crafting Requirements</h3>\n        <p>Crafting this item requires <strong>1 day</strong>, a workshop, and the appropriate crafting tools.</p>\n        <dl class=\"stat-block crafting-costs\">\n          <div class=\"stat-line\"><dt>Crafting DC</dt><dd>19 (16 from item level, +5 from rare, -2 from previous crafting)</dd></div>\n          <div class=\"stat-line\"><dt>Initial Cost</dt><dd>10 gp</dd></div>\n          <div class=\"stat-line\"><dt>Final Cost</dt><dd>10 gp</dd></div>\n          <div class=\"stat-line\"><dt>10% of Item Cost</dt><dd>2 gp</dd></div>\n        </dl>\n        <h3>Crafting Results</h3>\n        <div class=\"table-wrap\">\n          <table>\n            <thead><tr><th>Result</th><th>Consequence</th></tr></thead>\n            <tbody>\n              <tr><td>Critical Failure</td><td>Waste the day. Waste 10% of the item's total cost.</td></tr>\n              <tr><td>Failure</td><td>Waste the day. Start over.</td></tr>\n              <tr><td>Success</td><td>Pay the final cost. Make the item.</td></tr>\n              <tr><td>Critical Success</td><td>Reduce the total cost by an amount determined by the GM.</td></tr>\n            </tbody>\n          </table>\n        </div>\n      </section>\n    ",
+      "contentHtml": "\n      <dl class=\"stat-block\">\n        <div class=\"stat-line\"><dt>Formula</dt><dd>Rebel's Revolver</dd></div>\n        <div class=\"stat-line\"><dt>Known By</dt><dd>WE4LAND – PU373</dd></div>\n        <div class=\"stat-line\"><dt>Item Entry</dt><dd><a href=\"#entry/rebels-revolver-restored\">Rebel's Revolver, Restored</a></dd></div>\n      </dl>\n      \n      <section class=\"rules-subcard crafting-panel\">\n        <p class=\"formula-kicker\">Regular Crafting Formula</p>\n        <h3>Crafting Requirements</h3>\n        <p>With a formula, crafting this item requires <strong>1 day</strong>, a workshop, and the appropriate crafting tools.</p>\n        <dl class=\"stat-block crafting-costs\">\n          <div class=\"stat-line\"><dt>Crafting DC</dt><dd>19 (16 from item level, +5 from rare, -2 from previous crafting)</dd></div>\n          <div class=\"stat-line\"><dt>Initial Cost</dt><dd>10 gp</dd></div>\n          <div class=\"stat-line\"><dt>Final Cost</dt><dd>10 gp</dd></div>\n          <div class=\"stat-line\"><dt>10% of Item Cost</dt><dd>2 gp</dd></div>\n        </dl>\n        <h3>Crafting Results</h3>\n        <div class=\"table-wrap\">\n          <table>\n            <thead><tr><th>Result</th><th>Consequence</th></tr></thead>\n            <tbody>\n              <tr><td>Critical Failure</td><td>Lose the time spent and 10% of the item's total cost.</td></tr>\n              <tr><td>Failure</td><td>Lose the time spent. Start over.</td></tr>\n              <tr><td>Success</td><td>Pay the final cost. Make the item.</td></tr>\n              <tr><td>Critical Success</td><td>Reduce the total cost by an amount determined by the GM.</td></tr>\n            </tbody>\n          </table>\n        </div>\n      </section>\n    ",
       "cardBadges": [
         "Regular Crafting"
       ],
@@ -1907,7 +1907,7 @@
         "dc": 19,
         "initial": 10,
         "final": 10,
-        "tenPercent": 2
+        "tenPercent": 2.0
       },
       "formulaOwners": [
         "WE4LAND"
@@ -1923,10 +1923,10 @@
       "traits": [
         "Formula"
       ],
-      "summary": "A regular crafting formula with DC 21 and a 4 gp initial cost.",
-      "intro": "This formula uses WE4LAND’s regular one-day crafting process rather than Advanced Alchemy.",
+      "summary": "Future project. Crafting DC 21 with an initial cost of 4 gp.",
+      "intro": "A known formula takes one day, including the first craft. Without one, each invention check takes two days. Successful invention yields the item and its formula.",
       "source": "Feedback for Homebrew GitHub Site | Tabletop Projects – Feedback 9",
-      "contentHtml": "\n      <dl class=\"stat-block\">\n        <div class=\"stat-line\"><dt>Formula</dt><dd>Seeker Rifle</dd></div>\n        <div class=\"stat-line\"><dt>Known By</dt><dd>WE4LAND – PU373</dd></div>\n        <div class=\"stat-line\"><dt>Item Entry</dt><dd><a href=\"#entry/seeker-rifle\">Seeker Rifle</a></dd></div>\n      </dl>\n      \n      <section class=\"rules-subcard crafting-panel\">\n        <p class=\"formula-kicker\">Regular Crafting Formula</p>\n        <h3>Crafting Requirements</h3>\n        <p>Crafting this item requires <strong>1 day</strong>, a workshop, and the appropriate crafting tools.</p>\n        <dl class=\"stat-block crafting-costs\">\n          <div class=\"stat-line\"><dt>Crafting DC</dt><dd>21 (16 from item level, +5 from rare)</dd></div>\n          <div class=\"stat-line\"><dt>Initial Cost</dt><dd>4 gp</dd></div>\n          <div class=\"stat-line\"><dt>Final Cost</dt><dd>4 gp</dd></div>\n          <div class=\"stat-line\"><dt>10% of Item Cost</dt><dd>0.8 gp</dd></div>\n        </dl>\n        <h3>Crafting Results</h3>\n        <div class=\"table-wrap\">\n          <table>\n            <thead><tr><th>Result</th><th>Consequence</th></tr></thead>\n            <tbody>\n              <tr><td>Critical Failure</td><td>Waste the day. Waste 10% of the item's total cost.</td></tr>\n              <tr><td>Failure</td><td>Waste the day. Start over.</td></tr>\n              <tr><td>Success</td><td>Pay the final cost. Make the item.</td></tr>\n              <tr><td>Critical Success</td><td>Reduce the total cost by an amount determined by the GM.</td></tr>\n            </tbody>\n          </table>\n        </div>\n      </section>\n    ",
+      "contentHtml": "\n      <dl class=\"stat-block\">\n        <div class=\"stat-line\"><dt>Formula</dt><dd>Seeker Rifle</dd></div>\n        <div class=\"stat-line\"><dt>Project for</dt><dd>WE4LAND – PU373</dd></div>\n        <div class=\"stat-line\"><dt>Item Entry</dt><dd><a href=\"#entry/seeker-rifle\">Seeker Rifle</a></dd></div>\n      </dl>\n      \n      <section class=\"rules-subcard crafting-panel\">\n        <p class=\"formula-kicker\">Regular Crafting Formula</p>\n        <h3>Future Project</h3><p>First DC 21. After a successful craft, use DC 19.</p>\n        <p>With a formula, crafting this item requires <strong>1 day</strong>, a workshop, and the appropriate crafting tools.</p>\n        <dl class=\"stat-block crafting-costs\">\n          <div class=\"stat-line\"><dt>Crafting DC</dt><dd>21 (16 from item level, +5 from rare)</dd></div>\n          <div class=\"stat-line\"><dt>Initial Cost</dt><dd>4 gp</dd></div>\n          <div class=\"stat-line\"><dt>Final Cost</dt><dd>4 gp</dd></div>\n          <div class=\"stat-line\"><dt>10% of Item Cost</dt><dd>0.8 gp</dd></div>\n        </dl>\n        <h3>Crafting Results</h3>\n        <div class=\"table-wrap\">\n          <table>\n            <thead><tr><th>Result</th><th>Consequence</th></tr></thead>\n            <tbody>\n              <tr><td>Critical Failure</td><td>Lose the time spent and 10% of the item's total cost.</td></tr>\n              <tr><td>Failure</td><td>Lose the time spent. Start over.</td></tr>\n              <tr><td>Success</td><td>Pay the final cost. Make the item.</td></tr>\n              <tr><td>Critical Success</td><td>Reduce the total cost by an amount determined by the GM.</td></tr>\n            </tbody>\n          </table>\n        </div>\n      </section>\n    ",
       "cardBadges": [
         "Regular Crafting"
       ],
@@ -1951,10 +1951,10 @@
       "traits": [
         "Formula"
       ],
-      "summary": "A regular crafting formula with DC 33 and a 25 gp initial cost.",
-      "intro": "This formula uses WE4LAND’s regular one-day crafting process rather than Advanced Alchemy.",
+      "summary": "Future project. Crafting DC 33 with an initial cost of 25 gp.",
+      "intro": "A known formula takes one day, including the first craft. Without one, each invention check takes two days. Successful invention yields the item and its formula.",
       "source": "Feedback for Homebrew GitHub Site | Tabletop Projects – Feedback 9",
-      "contentHtml": "\n      <dl class=\"stat-block\">\n        <div class=\"stat-line\"><dt>Formula</dt><dd>Inubrix Ammunition</dd></div>\n        <div class=\"stat-line\"><dt>Known By</dt><dd>WE4LAND – PU373</dd></div>\n        <div class=\"stat-line\"><dt>Item Entry</dt><dd><a href=\"#entry/inubrix-ammunition\">Inubrix Ammunition</a></dd></div>\n      </dl>\n      \n      <section class=\"rules-subcard crafting-panel\">\n        <p class=\"formula-kicker\">Regular Crafting Formula</p>\n        <h3>Crafting Requirements</h3>\n        <p>Crafting this item requires <strong>1 day</strong>, a workshop, and the appropriate crafting tools.</p>\n        <dl class=\"stat-block crafting-costs\">\n          <div class=\"stat-line\"><dt>Crafting DC</dt><dd>33 (28 from item level, +5 from rare)</dd></div>\n          <div class=\"stat-line\"><dt>Initial Cost</dt><dd>25 gp</dd></div>\n          <div class=\"stat-line\"><dt>Final Cost</dt><dd>25 gp</dd></div>\n          <div class=\"stat-line\"><dt>10% of Item Cost</dt><dd>5 gp</dd></div>\n        </dl>\n        <h3>Crafting Results</h3>\n        <div class=\"table-wrap\">\n          <table>\n            <thead><tr><th>Result</th><th>Consequence</th></tr></thead>\n            <tbody>\n              <tr><td>Critical Failure</td><td>Waste the day. Waste 10% of the item's total cost.</td></tr>\n              <tr><td>Failure</td><td>Waste the day. Start over.</td></tr>\n              <tr><td>Success</td><td>Pay the final cost. Make the item.</td></tr>\n              <tr><td>Critical Success</td><td>Reduce the total cost by an amount determined by the GM.</td></tr>\n            </tbody>\n          </table>\n        </div>\n      </section>\n    ",
+      "contentHtml": "\n      <dl class=\"stat-block\">\n        <div class=\"stat-line\"><dt>Formula</dt><dd>Inubrix Ammunition</dd></div>\n        <div class=\"stat-line\"><dt>Project for</dt><dd>WE4LAND – PU373</dd></div>\n        <div class=\"stat-line\"><dt>Item Entry</dt><dd><a href=\"#entry/inubrix-ammunition\">Inubrix Ammunition</a></dd></div>\n      </dl>\n      \n      <section class=\"rules-subcard crafting-panel\">\n        <p class=\"formula-kicker\">Regular Crafting Formula</p>\n        <h3>Future Project</h3><p>First DC 33. After a successful craft, use DC 31.</p>\n        <p>With a formula, crafting this item requires <strong>1 day</strong>, a workshop, and the appropriate crafting tools.</p>\n        <dl class=\"stat-block crafting-costs\">\n          <div class=\"stat-line\"><dt>Crafting DC</dt><dd>33 (28 from item level, +5 from rare)</dd></div>\n          <div class=\"stat-line\"><dt>Initial Cost</dt><dd>25 gp</dd></div>\n          <div class=\"stat-line\"><dt>Final Cost</dt><dd>25 gp</dd></div>\n          <div class=\"stat-line\"><dt>10% of Item Cost</dt><dd>5 gp</dd></div>\n        </dl>\n        <h3>Crafting Results</h3>\n        <div class=\"table-wrap\">\n          <table>\n            <thead><tr><th>Result</th><th>Consequence</th></tr></thead>\n            <tbody>\n              <tr><td>Critical Failure</td><td>Lose the time spent and 10% of the item's total cost.</td></tr>\n              <tr><td>Failure</td><td>Lose the time spent. Start over.</td></tr>\n              <tr><td>Success</td><td>Pay the final cost. Make the item.</td></tr>\n              <tr><td>Critical Success</td><td>Reduce the total cost by an amount determined by the GM.</td></tr>\n            </tbody>\n          </table>\n        </div>\n      </section>\n    ",
       "cardBadges": [
         "Regular Crafting"
       ],
@@ -1963,7 +1963,7 @@
         "dc": 33,
         "initial": 25,
         "final": 25,
-        "tenPercent": 5
+        "tenPercent": 5.0
       },
       "formulaOwners": [
         "WE4LAND"
@@ -1979,10 +1979,10 @@
       "traits": [
         "Formula"
       ],
-      "summary": "A regular crafting formula with DC 15 and a 1.5 gp initial cost.",
-      "intro": "This formula uses WE4LAND’s regular one-day crafting process rather than Advanced Alchemy.",
+      "summary": "Future project. Crafting DC 15 with an initial cost of 1.5 gp.",
+      "intro": "A known formula takes one day, including the first craft. Without one, each invention check takes two days. Successful invention yields the item and its formula.",
       "source": "Feedback for Homebrew GitHub Site | Tabletop Projects – Feedback 9",
-      "contentHtml": "\n      <dl class=\"stat-block\">\n        <div class=\"stat-line\"><dt>Formula</dt><dd>Alchemist's Fire (Lesser)</dd></div>\n        <div class=\"stat-line\"><dt>Known By</dt><dd>WE4LAND – PU373</dd></div>\n        \n      </dl>\n      <p><a href=\"https://2e.aonprd.com/Equipment.aspx?ID=3287\" target=\"_blank\" rel=\"noreferrer\">Open the corresponding item on Archives of Nethys</a>.</p>\n      <section class=\"rules-subcard crafting-panel\">\n        <p class=\"formula-kicker\">Regular Crafting Formula</p>\n        <h3>Crafting Requirements</h3>\n        <p>Crafting this item requires <strong>1 day</strong>, a workshop, and the appropriate crafting tools.</p>\n        <dl class=\"stat-block crafting-costs\">\n          <div class=\"stat-line\"><dt>Crafting DC</dt><dd>15 (15 from item level)</dd></div>\n          <div class=\"stat-line\"><dt>Initial Cost</dt><dd>1.5 gp</dd></div>\n          <div class=\"stat-line\"><dt>Final Cost</dt><dd>1.5 gp</dd></div>\n          <div class=\"stat-line\"><dt>10% of Item Cost</dt><dd>0.3 gp</dd></div>\n        </dl>\n        <h3>Crafting Results</h3>\n        <div class=\"table-wrap\">\n          <table>\n            <thead><tr><th>Result</th><th>Consequence</th></tr></thead>\n            <tbody>\n              <tr><td>Critical Failure</td><td>Waste the day. Waste 10% of the item's total cost.</td></tr>\n              <tr><td>Failure</td><td>Waste the day. Start over.</td></tr>\n              <tr><td>Success</td><td>Pay the final cost. Make the item.</td></tr>\n              <tr><td>Critical Success</td><td>Reduce the total cost by an amount determined by the GM.</td></tr>\n            </tbody>\n          </table>\n        </div>\n      </section>\n    ",
+      "contentHtml": "\n      <dl class=\"stat-block\">\n        <div class=\"stat-line\"><dt>Formula</dt><dd>Alchemist's Fire (Lesser)</dd></div>\n        <div class=\"stat-line\"><dt>Project for</dt><dd>WE4LAND – PU373</dd></div>\n        \n      </dl>\n      <p><a href=\"https://2e.aonprd.com/Equipment.aspx?ID=3287\" target=\"_blank\" rel=\"noreferrer\">Open the corresponding item on Archives of Nethys</a>.</p>\n      <section class=\"rules-subcard crafting-panel\">\n        <p class=\"formula-kicker\">Regular Crafting Formula</p>\n        <h3>Future Project</h3><p>First DC 15. After a successful craft, use DC 13.</p>\n        <p>With a formula, crafting this item requires <strong>1 day</strong>, a workshop, and the appropriate crafting tools.</p>\n        <dl class=\"stat-block crafting-costs\">\n          <div class=\"stat-line\"><dt>Crafting DC</dt><dd>15 (15 from item level)</dd></div>\n          <div class=\"stat-line\"><dt>Initial Cost</dt><dd>1.5 gp</dd></div>\n          <div class=\"stat-line\"><dt>Final Cost</dt><dd>1.5 gp</dd></div>\n          <div class=\"stat-line\"><dt>10% of Item Cost</dt><dd>0.3 gp</dd></div>\n        </dl>\n        <h3>Crafting Results</h3>\n        <div class=\"table-wrap\">\n          <table>\n            <thead><tr><th>Result</th><th>Consequence</th></tr></thead>\n            <tbody>\n              <tr><td>Critical Failure</td><td>Lose the time spent and 10% of the item's total cost.</td></tr>\n              <tr><td>Failure</td><td>Lose the time spent. Start over.</td></tr>\n              <tr><td>Success</td><td>Pay the final cost. Make the item.</td></tr>\n              <tr><td>Critical Success</td><td>Reduce the total cost by an amount determined by the GM.</td></tr>\n            </tbody>\n          </table>\n        </div>\n      </section>\n    ",
       "cardBadges": [
         "Regular Crafting"
       ],
@@ -2007,10 +2007,10 @@
       "traits": [
         "Formula"
       ],
-      "summary": "A regular crafting formula with DC 15 and a 1.5 gp initial cost.",
-      "intro": "This formula uses WE4LAND’s regular one-day crafting process rather than Advanced Alchemy.",
+      "summary": "Future project. Crafting DC 15 with an initial cost of 1.5 gp.",
+      "intro": "A known formula takes one day, including the first craft. Without one, each invention check takes two days. Successful invention yields the item and its formula.",
       "source": "Feedback for Homebrew GitHub Site | Tabletop Projects – Feedback 9",
-      "contentHtml": "\n      <dl class=\"stat-block\">\n        <div class=\"stat-line\"><dt>Formula</dt><dd>Bottled Lightning (Lesser)</dd></div>\n        <div class=\"stat-line\"><dt>Known By</dt><dd>WE4LAND – PU373</dd></div>\n        \n      </dl>\n      <p><a href=\"https://2e.aonprd.com/Equipment.aspx?ID=3290\" target=\"_blank\" rel=\"noreferrer\">Open the corresponding item on Archives of Nethys</a>.</p>\n      <section class=\"rules-subcard crafting-panel\">\n        <p class=\"formula-kicker\">Regular Crafting Formula</p>\n        <h3>Crafting Requirements</h3>\n        <p>Crafting this item requires <strong>1 day</strong>, a workshop, and the appropriate crafting tools.</p>\n        <dl class=\"stat-block crafting-costs\">\n          <div class=\"stat-line\"><dt>Crafting DC</dt><dd>15 (15 from item level)</dd></div>\n          <div class=\"stat-line\"><dt>Initial Cost</dt><dd>1.5 gp</dd></div>\n          <div class=\"stat-line\"><dt>Final Cost</dt><dd>1.5 gp</dd></div>\n          <div class=\"stat-line\"><dt>10% of Item Cost</dt><dd>0.3 gp</dd></div>\n        </dl>\n        <h3>Crafting Results</h3>\n        <div class=\"table-wrap\">\n          <table>\n            <thead><tr><th>Result</th><th>Consequence</th></tr></thead>\n            <tbody>\n              <tr><td>Critical Failure</td><td>Waste the day. Waste 10% of the item's total cost.</td></tr>\n              <tr><td>Failure</td><td>Waste the day. Start over.</td></tr>\n              <tr><td>Success</td><td>Pay the final cost. Make the item.</td></tr>\n              <tr><td>Critical Success</td><td>Reduce the total cost by an amount determined by the GM.</td></tr>\n            </tbody>\n          </table>\n        </div>\n      </section>\n    ",
+      "contentHtml": "\n      <dl class=\"stat-block\">\n        <div class=\"stat-line\"><dt>Formula</dt><dd>Bottled Lightning (Lesser)</dd></div>\n        <div class=\"stat-line\"><dt>Project for</dt><dd>WE4LAND – PU373</dd></div>\n        \n      </dl>\n      <p><a href=\"https://2e.aonprd.com/Equipment.aspx?ID=3290\" target=\"_blank\" rel=\"noreferrer\">Open the corresponding item on Archives of Nethys</a>.</p>\n      <section class=\"rules-subcard crafting-panel\">\n        <p class=\"formula-kicker\">Regular Crafting Formula</p>\n        <h3>Future Project</h3><p>First DC 15. After a successful craft, use DC 13.</p>\n        <p>With a formula, crafting this item requires <strong>1 day</strong>, a workshop, and the appropriate crafting tools.</p>\n        <dl class=\"stat-block crafting-costs\">\n          <div class=\"stat-line\"><dt>Crafting DC</dt><dd>15 (15 from item level)</dd></div>\n          <div class=\"stat-line\"><dt>Initial Cost</dt><dd>1.5 gp</dd></div>\n          <div class=\"stat-line\"><dt>Final Cost</dt><dd>1.5 gp</dd></div>\n          <div class=\"stat-line\"><dt>10% of Item Cost</dt><dd>0.3 gp</dd></div>\n        </dl>\n        <h3>Crafting Results</h3>\n        <div class=\"table-wrap\">\n          <table>\n            <thead><tr><th>Result</th><th>Consequence</th></tr></thead>\n            <tbody>\n              <tr><td>Critical Failure</td><td>Lose the time spent and 10% of the item's total cost.</td></tr>\n              <tr><td>Failure</td><td>Lose the time spent. Start over.</td></tr>\n              <tr><td>Success</td><td>Pay the final cost. Make the item.</td></tr>\n              <tr><td>Critical Success</td><td>Reduce the total cost by an amount determined by the GM.</td></tr>\n            </tbody>\n          </table>\n        </div>\n      </section>\n    ",
       "cardBadges": [
         "Regular Crafting"
       ],
@@ -2035,10 +2035,10 @@
       "traits": [
         "Formula"
       ],
-      "summary": "A regular crafting formula with DC 14 and a 0.05 gp initial cost.",
-      "intro": "This formula uses WE4LAND’s regular one-day crafting process rather than Advanced Alchemy.",
+      "summary": "Disposable silencer • Crafting DC 14 • 0.05 gp now and 0.05 gp to finish.",
+      "intro": "A known formula takes one day, including the first craft. Without one, each invention check takes two days. Successful invention yields the item and its formula.",
       "source": "Feedback for Homebrew GitHub Site | Tabletop Projects – Feedback 9",
-      "contentHtml": "\n      <dl class=\"stat-block\">\n        <div class=\"stat-line\"><dt>Formula</dt><dd>Silencer</dd></div>\n        <div class=\"stat-line\"><dt>Known By</dt><dd>WE4LAND – PU373</dd></div>\n        \n      </dl>\n      <p><a href=\"https://2e.aonprd.com/Equipment.aspx?ID=1206\" target=\"_blank\" rel=\"noreferrer\">Open the corresponding item on Archives of Nethys</a>.</p>\n      <section class=\"rules-subcard crafting-panel\">\n        <p class=\"formula-kicker\">Regular Crafting Formula</p>\n        <h3>Crafting Requirements</h3>\n        <p>Crafting this item requires <strong>1 day</strong>, a workshop, and the appropriate crafting tools.</p>\n        <dl class=\"stat-block crafting-costs\">\n          <div class=\"stat-line\"><dt>Crafting DC</dt><dd>14 (14 from item level, +2 from uncommon, -2 from previous crafting)</dd></div>\n          <div class=\"stat-line\"><dt>Initial Cost</dt><dd>0.05 gp</dd></div>\n          <div class=\"stat-line\"><dt>Final Cost</dt><dd>0.05 gp</dd></div>\n          <div class=\"stat-line\"><dt>10% of Item Cost</dt><dd>0.01 gp</dd></div>\n        </dl>\n        <h3>Crafting Results</h3>\n        <div class=\"table-wrap\">\n          <table>\n            <thead><tr><th>Result</th><th>Consequence</th></tr></thead>\n            <tbody>\n              <tr><td>Critical Failure</td><td>Waste the day. Waste 10% of the item's total cost.</td></tr>\n              <tr><td>Failure</td><td>Waste the day. Start over.</td></tr>\n              <tr><td>Success</td><td>Pay the final cost. Make the item.</td></tr>\n              <tr><td>Critical Success</td><td>Reduce the total cost by an amount determined by the GM.</td></tr>\n            </tbody>\n          </table>\n        </div>\n      </section>\n    ",
+      "contentHtml": "\n      <dl class=\"stat-block\">\n        <div class=\"stat-line\"><dt>Formula</dt><dd>Silencer</dd></div>\n        <div class=\"stat-line\"><dt>Known By</dt><dd>WE4LAND – PU373</dd></div>\n        \n      </dl>\n      <p><a href=\"https://2e.aonprd.com/Equipment.aspx?ID=1206\" target=\"_blank\" rel=\"noreferrer\">Open the corresponding item on Archives of Nethys</a>.</p>\n      <section class=\"rules-subcard crafting-panel\">\n        <p class=\"formula-kicker\">Regular Crafting Formula</p>\n        <h3>Crafting Requirements</h3>\n        <p>With a formula, crafting this item requires <strong>1 day</strong>, a workshop, and the appropriate crafting tools.</p>\n        <dl class=\"stat-block crafting-costs\">\n          <div class=\"stat-line\"><dt>Crafting DC</dt><dd>14 (14 from item level, +2 from uncommon, -2 from previous crafting)</dd></div>\n          <div class=\"stat-line\"><dt>Initial Cost</dt><dd>0.05 gp</dd></div>\n          <div class=\"stat-line\"><dt>Final Cost</dt><dd>0.05 gp</dd></div>\n          <div class=\"stat-line\"><dt>10% of Item Cost</dt><dd>0.01 gp</dd></div>\n        </dl>\n        <h3>Crafting Results</h3>\n        <div class=\"table-wrap\">\n          <table>\n            <thead><tr><th>Result</th><th>Consequence</th></tr></thead>\n            <tbody>\n              <tr><td>Critical Failure</td><td>Lose the time spent and 10% of the item's total cost.</td></tr>\n              <tr><td>Failure</td><td>Lose the time spent. Start over.</td></tr>\n              <tr><td>Success</td><td>Pay the final cost. Make the item.</td></tr>\n              <tr><td>Critical Success</td><td>Reduce the total cost by an amount determined by the GM.</td></tr>\n            </tbody>\n          </table>\n        </div>\n      </section>\n    ",
       "cardBadges": [
         "Regular Crafting"
       ],
@@ -2063,10 +2063,10 @@
       "traits": [
         "Formula"
       ],
-      "summary": "A regular crafting formula with DC 12 and a 0.05 gp initial cost.",
-      "intro": "This formula uses WE4LAND’s regular one-day crafting process rather than Advanced Alchemy.",
+      "summary": "Crafting DC 12 with an initial cost of 0.05 gp.",
+      "intro": "A known formula takes one day, including the first craft. Without one, each invention check takes two days. Successful invention yields the item and its formula.",
       "source": "Feedback for Homebrew GitHub Site | Tabletop Projects – Feedback 9",
-      "contentHtml": "\n      <dl class=\"stat-block\">\n        <div class=\"stat-line\"><dt>Formula</dt><dd>Earplugs</dd></div>\n        <div class=\"stat-line\"><dt>Known By</dt><dd>WE4LAND – PU373</dd></div>\n        \n      </dl>\n      <p><a href=\"https://2e.aonprd.com/Equipment.aspx?ID=1203\" target=\"_blank\" rel=\"noreferrer\">Open the corresponding item on Archives of Nethys</a>.</p>\n      <section class=\"rules-subcard crafting-panel\">\n        <p class=\"formula-kicker\">Regular Crafting Formula</p>\n        <h3>Crafting Requirements</h3>\n        <p>Crafting this item requires <strong>1 day</strong>, a workshop, and the appropriate crafting tools.</p>\n        <dl class=\"stat-block crafting-costs\">\n          <div class=\"stat-line\"><dt>Crafting DC</dt><dd>12 (14 from item level, -2 from previous crafting)</dd></div>\n          <div class=\"stat-line\"><dt>Initial Cost</dt><dd>0.05 gp</dd></div>\n          <div class=\"stat-line\"><dt>Final Cost</dt><dd>0.05 gp</dd></div>\n          <div class=\"stat-line\"><dt>10% of Item Cost</dt><dd>0.01 gp</dd></div>\n        </dl>\n        <h3>Crafting Results</h3>\n        <div class=\"table-wrap\">\n          <table>\n            <thead><tr><th>Result</th><th>Consequence</th></tr></thead>\n            <tbody>\n              <tr><td>Critical Failure</td><td>Waste the day. Waste 10% of the item's total cost.</td></tr>\n              <tr><td>Failure</td><td>Waste the day. Start over.</td></tr>\n              <tr><td>Success</td><td>Pay the final cost. Make the item.</td></tr>\n              <tr><td>Critical Success</td><td>Reduce the total cost by an amount determined by the GM.</td></tr>\n            </tbody>\n          </table>\n        </div>\n      </section>\n    ",
+      "contentHtml": "\n      <dl class=\"stat-block\">\n        <div class=\"stat-line\"><dt>Formula</dt><dd>Earplugs</dd></div>\n        <div class=\"stat-line\"><dt>Known By</dt><dd>WE4LAND – PU373</dd></div>\n        \n      </dl>\n      <p><a href=\"https://2e.aonprd.com/Equipment.aspx?ID=1203\" target=\"_blank\" rel=\"noreferrer\">Open the corresponding item on Archives of Nethys</a>.</p>\n      <section class=\"rules-subcard crafting-panel\">\n        <p class=\"formula-kicker\">Regular Crafting Formula</p>\n        <h3>Crafting Requirements</h3>\n        <p>With a formula, crafting this item requires <strong>1 day</strong>, a workshop, and the appropriate crafting tools.</p>\n        <dl class=\"stat-block crafting-costs\">\n          <div class=\"stat-line\"><dt>Crafting DC</dt><dd>12 (14 from item level, -2 from previous crafting)</dd></div>\n          <div class=\"stat-line\"><dt>Initial Cost</dt><dd>0.05 gp</dd></div>\n          <div class=\"stat-line\"><dt>Final Cost</dt><dd>0.05 gp</dd></div>\n          <div class=\"stat-line\"><dt>10% of Item Cost</dt><dd>0.01 gp</dd></div>\n        </dl>\n        <h3>Crafting Results</h3>\n        <div class=\"table-wrap\">\n          <table>\n            <thead><tr><th>Result</th><th>Consequence</th></tr></thead>\n            <tbody>\n              <tr><td>Critical Failure</td><td>Lose the time spent and 10% of the item's total cost.</td></tr>\n              <tr><td>Failure</td><td>Lose the time spent. Start over.</td></tr>\n              <tr><td>Success</td><td>Pay the final cost. Make the item.</td></tr>\n              <tr><td>Critical Success</td><td>Reduce the total cost by an amount determined by the GM.</td></tr>\n            </tbody>\n          </table>\n        </div>\n      </section>\n    ",
       "cardBadges": [
         "Regular Crafting"
       ],
@@ -2083,18 +2083,18 @@
     },
     {
       "id": "formula-black-powder-dose-or-round",
-      "title": "Black Powder (Dose or Round)",
+      "title": "Black Powder",
       "category": "Formulae",
       "typeLabel": "Formula",
-      "levelLabel": "Crafting DC 14",
-      "headingLabel": "Crafting DC 14",
+      "levelLabel": "Crafting DC 14 / 16 / 24",
+      "headingLabel": "Crafting DC 14 / 16 / 24",
       "traits": [
         "Formula"
       ],
-      "summary": "A regular crafting formula with DC 14 and a 0.01 gp initial cost.",
-      "intro": "This formula uses WE4LAND’s regular one-day crafting process rather than Advanced Alchemy.",
+      "summary": "Dose or round DC 14 • Horn DC 16 • Keg DC 24",
+      "intro": "A known formula takes one day, including the first craft. Without one, each invention check takes two days. Successful invention yields the item and its formula.",
       "source": "Feedback for Homebrew GitHub Site | Tabletop Projects – Feedback 10",
-      "contentHtml": "\n      <dl class=\"stat-block\">\n        <div class=\"stat-line\"><dt>Formula</dt><dd>Black Powder (Dose or Round)</dd></div>\n        <div class=\"stat-line\"><dt>Known By</dt><dd>WE4LAND – PU373</dd></div>\n      </dl>\n      <p><a href=\"https://2e.aonprd.com/Equipment.aspx?ID=1190\" target=\"_blank\" rel=\"noreferrer\">Open the corresponding item on Archives of Nethys</a>.</p>\n      <section class=\"rules-subcard crafting-panel\">\n        <p class=\"formula-kicker\">Regular Crafting Formula</p>\n        <h3>Crafting Requirements</h3>\n        <p>Crafting this item requires <strong>1 day</strong>, a workshop, and the appropriate crafting tools.</p>\n        <dl class=\"stat-block crafting-costs\">\n          <div class=\"stat-line\"><dt>Crafting DC</dt><dd>14 (14 from item level, +2 from uncommon, -2 from previous crafting)</dd></div>\n          <div class=\"stat-line\"><dt>Initial Cost</dt><dd>0.01 gp</dd></div>\n          <div class=\"stat-line\"><dt>Final Cost</dt><dd>-</dd></div>\n          <div class=\"stat-line\"><dt>10% of Item Cost</dt><dd>0.01 gp</dd></div>\n        </dl>\n        <h3>Crafting Results</h3>\n        <div class=\"table-wrap\">\n          <table>\n            <thead><tr><th>Result</th><th>Consequence</th></tr></thead>\n            <tbody>\n              <tr><td>Critical Failure</td><td>Waste the day. Waste 10% of the item's total cost.</td></tr>\n              <tr><td>Failure</td><td>Waste the day. Start over.</td></tr>\n              <tr><td>Success</td><td>Make the item; no final payment is required.</td></tr>\n              <tr><td>Critical Success</td><td>Reduce the total cost by an amount determined by the GM.</td></tr>\n            </tbody>\n          </table>\n        </div>\n      </section>\n    ",
+      "contentHtml": "\n      <dl class=\"stat-block\">\n        <div class=\"stat-line\"><dt>Formula</dt><dd>Black Powder</dd></div>\n        <div class=\"stat-line\"><dt>Known By</dt><dd>WE4LAND – PU373</dd></div>\n      </dl>\n      <p><a href=\"https://2e.aonprd.com/Equipment.aspx?ID=1190\" target=\"_blank\" rel=\"noreferrer\">Open the corresponding item on Archives of Nethys</a>.</p>\n      <section class=\"rules-subcard crafting-panel\">\n        <p class=\"formula-kicker\">Regular Crafting Formula</p>\n        <h3>Crafting Requirements</h3>\n        <p>With a formula, crafting this item requires <strong>1 day</strong>, a workshop, and the appropriate crafting tools.</p>\n        <h3>Dose or Round</h3><dl class=\"stat-block crafting-costs\">\n          <div class=\"stat-line\"><dt>Crafting DC</dt><dd>14 (14 from item level, +2 from uncommon, -2 from previous crafting)</dd></div>\n          <div class=\"stat-line\"><dt>Initial Cost</dt><dd>0.01 gp</dd></div>\n          <div class=\"stat-line\"><dt>Final Cost</dt><dd>-</dd></div>\n          <div class=\"stat-line\"><dt>10% of Item Cost</dt><dd>0.001 gp</dd></div>\n        </dl>\n        <h3>Horn and Keg</h3><div class=\"table-wrap\"><table><thead><tr><th>Version</th><th>DC</th><th>Initial</th><th>Final</th><th>Critical failure</th></tr></thead><tbody><tr><td>Horn • level 2</td><td>16 (16 + 2 − 2)</td><td>2.5 gp</td><td>2.5 gp</td><td>0.5 gp</td></tr><tr><td>Keg • level 6</td><td>24 (22 + 2)</td><td>25 gp</td><td>25 gp</td><td>5 gp</td></tr></tbody></table></div><p>One formula covers all sizes. The keg takes one day with the formula. Its DC drops to 22 after the first successful keg.</p><h3>Crafting Results</h3>\n        <div class=\"table-wrap\">\n          <table>\n            <thead><tr><th>Result</th><th>Consequence</th></tr></thead>\n            <tbody>\n              <tr><td>Critical Failure</td><td>Lose the time spent and 10% of the item's total cost.</td></tr>\n              <tr><td>Failure</td><td>Lose the time spent. Start over.</td></tr>\n              <tr><td>Success</td><td>Make the item; no final payment is required.</td></tr>\n              <tr><td>Critical Success</td><td>Reduce the total cost by an amount determined by the GM.</td></tr>\n            </tbody>\n          </table>\n        </div>\n      </section>\n    ",
       "cardBadges": [
         "Regular Crafting"
       ],
@@ -2103,35 +2103,7 @@
         "dc": 14,
         "initial": 0.01,
         "final": "-",
-        "tenPercent": 0.01
-      },
-      "formulaOwners": [
-        "WE4LAND"
-      ]
-    },
-    {
-      "id": "formula-black-powder-horn",
-      "title": "Black Powder (Horn)",
-      "category": "Formulae",
-      "typeLabel": "Formula",
-      "levelLabel": "Crafting DC 16",
-      "headingLabel": "Crafting DC 16",
-      "traits": [
-        "Formula"
-      ],
-      "summary": "A regular crafting formula with DC 16 and a 2.5 gp initial cost.",
-      "intro": "This formula uses WE4LAND’s regular one-day crafting process rather than Advanced Alchemy.",
-      "source": "Feedback for Homebrew GitHub Site | Tabletop Projects – Feedback 10",
-      "contentHtml": "\n      <dl class=\"stat-block\">\n        <div class=\"stat-line\"><dt>Formula</dt><dd>Black Powder (Horn)</dd></div>\n        <div class=\"stat-line\"><dt>Known By</dt><dd>WE4LAND – PU373</dd></div>\n      </dl>\n      <p><a href=\"https://2e.aonprd.com/Equipment.aspx?ID=1190\" target=\"_blank\" rel=\"noreferrer\">Open the corresponding item on Archives of Nethys</a>.</p>\n      <section class=\"rules-subcard crafting-panel\">\n        <p class=\"formula-kicker\">Regular Crafting Formula</p>\n        <h3>Crafting Requirements</h3>\n        <p>Crafting this item requires <strong>1 day</strong>, a workshop, and the appropriate crafting tools.</p>\n        <dl class=\"stat-block crafting-costs\">\n          <div class=\"stat-line\"><dt>Crafting DC</dt><dd>16 (16 from item level, +2 from uncommon, -2 from previous crafting)</dd></div>\n          <div class=\"stat-line\"><dt>Initial Cost</dt><dd>2.5 gp</dd></div>\n          <div class=\"stat-line\"><dt>Final Cost</dt><dd>2.5 gp</dd></div>\n          <div class=\"stat-line\"><dt>10% of Item Cost</dt><dd>0.5 gp</dd></div>\n        </dl>\n        <h3>Crafting Results</h3>\n        <div class=\"table-wrap\">\n          <table>\n            <thead><tr><th>Result</th><th>Consequence</th></tr></thead>\n            <tbody>\n              <tr><td>Critical Failure</td><td>Waste the day. Waste 10% of the item's total cost.</td></tr>\n              <tr><td>Failure</td><td>Waste the day. Start over.</td></tr>\n              <tr><td>Success</td><td>Pay the final cost. Make the item.</td></tr>\n              <tr><td>Critical Success</td><td>Reduce the total cost by an amount determined by the GM.</td></tr>\n            </tbody>\n          </table>\n        </div>\n      </section>\n    ",
-      "cardBadges": [
-        "Regular Crafting"
-      ],
-      "regularCrafting": true,
-      "crafting": {
-        "dc": 16,
-        "initial": 2.5,
-        "final": 2.5,
-        "tenPercent": 0.5
+        "tenPercent": 0.001
       },
       "formulaOwners": [
         "WE4LAND"
@@ -2147,10 +2119,10 @@
       "traits": [
         "Formula"
       ],
-      "summary": "A regular crafting formula with DC 14 and a 0.05 gp initial cost.",
-      "intro": "This formula uses WE4LAND’s regular one-day crafting process rather than Advanced Alchemy.",
+      "summary": "Crafting DC 14 with an initial cost of 0.05 gp.",
+      "intro": "A known formula takes one day, including the first craft. Without one, each invention check takes two days. Successful invention yields the item and its formula.",
       "source": "Feedback for Homebrew GitHub Site | Tabletop Projects – Feedback 10",
-      "contentHtml": "\n      <dl class=\"stat-block\">\n        <div class=\"stat-line\"><dt>Formula</dt><dd>Generic Firearm Ammunition</dd></div>\n        <div class=\"stat-line\"><dt>Known By</dt><dd>WE4LAND – PU373</dd></div>\n      </dl>\n      <p><a href=\"https://2e.aonprd.com/Weapons.aspx?ID=211\" target=\"_blank\" rel=\"noreferrer\">Open the corresponding item on Archives of Nethys</a>.</p>\n      <section class=\"rules-subcard crafting-panel\">\n        <p class=\"formula-kicker\">Regular Crafting Formula</p>\n        <h3>Crafting Requirements</h3>\n        <p>Crafting this item requires <strong>1 day</strong>, a workshop, and the appropriate crafting tools.</p>\n        <dl class=\"stat-block crafting-costs\">\n          <div class=\"stat-line\"><dt>Crafting DC</dt><dd>14 (14 from item level, +2 from uncommon, -2 from previous crafting)</dd></div>\n          <div class=\"stat-line\"><dt>Initial Cost</dt><dd>0.05 gp</dd></div>\n          <div class=\"stat-line\"><dt>Final Cost</dt><dd>0.05 gp</dd></div>\n          <div class=\"stat-line\"><dt>10% of Item Cost</dt><dd>0.01 gp</dd></div>\n        </dl>\n        <h3>Crafting Results</h3>\n        <div class=\"table-wrap\">\n          <table>\n            <thead><tr><th>Result</th><th>Consequence</th></tr></thead>\n            <tbody>\n              <tr><td>Critical Failure</td><td>Waste the day. Waste 10% of the item's total cost.</td></tr>\n              <tr><td>Failure</td><td>Waste the day. Start over.</td></tr>\n              <tr><td>Success</td><td>Pay the final cost. Make the item.</td></tr>\n              <tr><td>Critical Success</td><td>Reduce the total cost by an amount determined by the GM.</td></tr>\n            </tbody>\n          </table>\n        </div>\n      </section>\n    ",
+      "contentHtml": "\n      <dl class=\"stat-block\">\n        <div class=\"stat-line\"><dt>Formula</dt><dd>Generic Firearm Ammunition</dd></div>\n        <div class=\"stat-line\"><dt>Known By</dt><dd>WE4LAND – PU373</dd></div>\n      </dl>\n      <p><a href=\"https://2e.aonprd.com/Weapons.aspx?ID=211\" target=\"_blank\" rel=\"noreferrer\">Open the corresponding item on Archives of Nethys</a>.</p>\n      <section class=\"rules-subcard crafting-panel\">\n        <p class=\"formula-kicker\">Regular Crafting Formula</p>\n        <h3>Crafting Requirements</h3>\n        <p>With a formula, crafting this item requires <strong>1 day</strong>, a workshop, and the appropriate crafting tools.</p>\n        <dl class=\"stat-block crafting-costs\">\n          <div class=\"stat-line\"><dt>Crafting DC</dt><dd>14 (14 from item level, +2 from uncommon, -2 from previous crafting)</dd></div>\n          <div class=\"stat-line\"><dt>Initial Cost</dt><dd>0.05 gp</dd></div>\n          <div class=\"stat-line\"><dt>Final Cost</dt><dd>0.05 gp</dd></div>\n          <div class=\"stat-line\"><dt>10% of Item Cost</dt><dd>0.01 gp</dd></div>\n        </dl>\n        <h3>Crafting Results</h3>\n        <div class=\"table-wrap\">\n          <table>\n            <thead><tr><th>Result</th><th>Consequence</th></tr></thead>\n            <tbody>\n              <tr><td>Critical Failure</td><td>Lose the time spent and 10% of the item's total cost.</td></tr>\n              <tr><td>Failure</td><td>Lose the time spent. Start over.</td></tr>\n              <tr><td>Success</td><td>Pay the final cost. Make the item.</td></tr>\n              <tr><td>Critical Success</td><td>Reduce the total cost by an amount determined by the GM.</td></tr>\n            </tbody>\n          </table>\n        </div>\n      </section>\n    ",
       "cardBadges": [
         "Regular Crafting"
       ],
@@ -2600,6 +2572,77 @@
       "intro": "A malleable earplug that melts into mercurial fluid and evaporates after a successful counteraction, or hardens and falls out after failure.",
       "source": "Gaileia — Solidarity Project, rookie/independent Catena equipment (homebrew, October 2026)",
       "contentHtml": "\n<dl class=\"stat-block\"><div class=\"stat-line\"><dt>Price</dt><dd>350 gp</dd></div><div class=\"stat-line\"><dt>Usage</dt><dd>Worn, one ear</dd></div><div class=\"stat-line\"><dt>Bulk</dt><dd>—</dd></div><div class=\"stat-line\"><dt>Activate</dt><dd>↺ Reaction (concentrate)</dd></div><div class=\"stat-line\"><dt>Trigger</dt><dd>An arcane, occult, or primal magical effect is about to control your actions, possess you, or directly alter your emotions, memories, or decisions.</dd></div><div class=\"stat-line\"><dt>Requirements</dt><dd>The plug is inserted in your ear.</dd></div></dl>\n<section class=\"rules-subcard\"><h3>Effect</h3><p>The plug warns you that the triggering interference is occurring even if you would not normally recognize the magic. Attempt a +23 counteract check at rank 6 against that effect as it applies to you. On a successful counteract, the effect is disrupted for you; otherwise it resolves normally. The plug is consumed either way. It does not retroactively restore modified memories, protect against all illusions, or negate nonmagical coercion.</p></section>\n<section class=\"rules-subcard\"><h3>GM Balance Note</h3><p>An optional kit substitution for Sway and Claim cases.</p></section>\n<p class=\"source-note\">Restricted Solidarity Project equipment. This is a recoverable, single-use consumable; its fixed checks and effects work for any wielder meeting the listed requirements, regardless of Catena membership.</p>\n"
+    },
+    {
+      "id": "integrated-silencer",
+      "title": "Integrated Silencer",
+      "category": "Items",
+      "typeLabel": "Firearm Modification",
+      "levelLabel": "Item 3",
+      "headingLabel": "Item 3",
+      "traits": [
+        "Uncommon"
+      ],
+      "summary": "A reusable silencer fitted permanently to a single firearm.",
+      "intro": "A precisely fitted suppressor quiets the report of one specific firearm.",
+      "source": "Gaileia • Integrated Silencer",
+      "contentHtml": "<dl class=\"stat-block\"><div class=\"stat-line\"><dt>Price</dt><dd>50 gp</dd></div><div class=\"stat-line\"><dt>Bulk</dt><dd>L</dd></div><div class=\"stat-line\"><dt>Usage</dt><dd>Integrated into one specific firearm</dd></div></dl><p>This reusable silencer is permanently crafted for one specific firearm and cannot be fitted to another firearm without being rebuilt. It cannot be fitted to a weapon with the scatter trait.</p><p>When the firearm is fired, its report produces only a <b>quiet noise</b>. The silencer suppresses only the firearm's report; it does not silence the projectile's impact, screams, disturbed debris, muzzle flash, or other sounds caused by the attack. It does not automatically allow the wielder to remain hidden or prevent the wielder from becoming observed after making a Strike.</p><p>The silencer has no shot limit or daily use limit and requires no durability roll. Removing it or rebuilding it for a different firearm requires Crafting; it cannot be transferred using an Interact action.</p><p><a href=\"#entry/formula-integrated-silencer\">Integrated Silencer formula</a></p>"
+    },
+    {
+      "id": "formula-integrated-silencer",
+      "title": "Integrated Silencer",
+      "category": "Formulae",
+      "typeLabel": "Formula",
+      "levelLabel": "Crafting DC 20",
+      "headingLabel": "Crafting DC 20",
+      "traits": [
+        "Formula"
+      ],
+      "summary": "In development. Crafting DC 20 with an initial cost of 25 gp.",
+      "intro": "A known formula takes one day, including the first craft. Without one, each invention check takes two days. Successful invention yields the item and its formula.",
+      "source": "Gaileia • WE4LAND’s Formulae",
+      "contentHtml": "\n      <dl class=\"stat-block\">\n        <div class=\"stat-line\"><dt>Formula</dt><dd>Integrated Silencer</dd></div>\n        <div class=\"stat-line\"><dt>Project for</dt><dd>WE4LAND – PU373</dd></div>\n        \n      </dl>\n      <p><a href=\"#entry/integrated-silencer\">Integrated Silencer</a></p>\n      <section class=\"rules-subcard crafting-panel\">\n        <p class=\"formula-kicker\">Regular Crafting Formula</p>\n        <h3>Future Project</h3><p>First DC 20. After a successful craft, use DC 18.</p>\n        <p>With a formula, crafting this item requires <strong>1 day</strong>, a workshop, and the appropriate crafting tools.</p>\n        <dl class=\"stat-block crafting-costs\">\n          <div class=\"stat-line\"><dt>Crafting DC</dt><dd>20 (18 from item level, +2 from uncommon)</dd></div>\n          <div class=\"stat-line\"><dt>Initial Cost</dt><dd>25 gp</dd></div>\n          <div class=\"stat-line\"><dt>Final Cost</dt><dd>25 gp</dd></div>\n          <div class=\"stat-line\"><dt>10% of Item Cost</dt><dd>5 gp</dd></div>\n        </dl>\n        <h3>Crafting Results</h3>\n        <div class=\"table-wrap\">\n          <table>\n            <thead><tr><th>Result</th><th>Consequence</th></tr></thead>\n            <tbody>\n              <tr><td>Critical Failure</td><td>Lose the time spent and 10% of the item's total cost.</td></tr>\n              <tr><td>Failure</td><td>Lose the time spent. Start over.</td></tr>\n              <tr><td>Success</td><td>Pay the final cost. Make the item.</td></tr>\n              <tr><td>Critical Success</td><td>Reduce the total cost by an amount determined by the GM.</td></tr>\n            </tbody>\n          </table>\n        </div>\n      </section>\n    ",
+      "cardBadges": [
+        "Regular Crafting"
+      ],
+      "regularCrafting": true,
+      "crafting": {
+        "dc": 20,
+        "initial": 25,
+        "final": 25,
+        "tenPercent": 5.0
+      },
+      "formulaOwners": [
+        "WE4LAND"
+      ]
+    },
+    {
+      "id": "formula-spike-launcher",
+      "title": "Spike Launcher",
+      "category": "Formulae",
+      "typeLabel": "Formula",
+      "levelLabel": "Crafting DC 24",
+      "headingLabel": "Crafting DC 24",
+      "traits": [
+        "Formula"
+      ],
+      "summary": "Future project. Crafting DC 24 with an initial cost of 125 gp.",
+      "intro": "A known formula takes one day, including the first craft. Without one, each invention check takes two days. Successful invention yields the item and its formula.",
+      "source": "Gaileia • WE4LAND’s Formulae",
+      "contentHtml": "\n      <dl class=\"stat-block\">\n        <div class=\"stat-line\"><dt>Formula</dt><dd>Spike Launcher</dd></div>\n        <div class=\"stat-line\"><dt>Project for</dt><dd>WE4LAND – PU373</dd></div>\n        \n      </dl>\n      <p>A level 6 beast gun commissioned from a qualified crafter. Each supplied manticore spine covers 3.5 gp of the initial payment.</p>\n      <section class=\"rules-subcard crafting-panel\">\n        <p class=\"formula-kicker\">Regular Crafting Formula</p>\n        <h3>Future Project</h3><p>First DC 24. After a successful craft, use DC 22.</p>\n        <p>With a formula, crafting this item requires <strong>1 day</strong>, a workshop, and the appropriate crafting tools.</p>\n        <dl class=\"stat-block crafting-costs\">\n          <div class=\"stat-line\"><dt>Crafting DC</dt><dd>24 (22 from item level, +2 from uncommon)</dd></div>\n          <div class=\"stat-line\"><dt>Initial Cost</dt><dd>125 gp</dd></div>\n          <div class=\"stat-line\"><dt>Final Cost</dt><dd>125 gp</dd></div>\n          <div class=\"stat-line\"><dt>10% of Item Cost</dt><dd>25 gp</dd></div>\n        </dl>\n        <h3>Crafting Results</h3>\n        <div class=\"table-wrap\">\n          <table>\n            <thead><tr><th>Result</th><th>Consequence</th></tr></thead>\n            <tbody>\n              <tr><td>Critical Failure</td><td>Lose the time spent and 10% of the item's total cost.</td></tr>\n              <tr><td>Failure</td><td>Lose the time spent. Start over.</td></tr>\n              <tr><td>Success</td><td>Pay the final cost. Make the item.</td></tr>\n              <tr><td>Critical Success</td><td>Reduce the total cost by an amount determined by the GM.</td></tr>\n            </tbody>\n          </table>\n        </div>\n      </section>\n    ",
+      "cardBadges": [
+        "Regular Crafting"
+      ],
+      "regularCrafting": true,
+      "crafting": {
+        "dc": 24,
+        "initial": 125,
+        "final": 125,
+        "tenPercent": 25.0
+      },
+      "formulaOwners": [
+        "WE4LAND"
+      ]
     }
   ]
 }

@@ -26,7 +26,7 @@ const categorySymbols = context.window.GAILEIA_CATEGORY_SYMBOLS;
 const byId = Object.fromEntries(entries.map((entry) => [entry.id, entry]));
 const ids = entries.map((entry) => entry.id);
 
-assert.equal(entries.length, 109, "expected 109 catalogue entries with three Catena tiers and their equipment");
+assert.equal(entries.length, 111, "expected 111 catalogue entries with three Catena tiers and their equipment");
 assert.equal(new Set(ids).size, ids.length, "entry IDs must be unique");
 assert.equal(categories.length - 1, 14, "expected 14 collections");
 assert.equal(collectionsConfig.schemaVersion, 1);
@@ -89,9 +89,9 @@ const formulae = entries.filter((entry) => entry.category === "Formulae");
 const advancedFormulae = formulae.filter((entry) => entry.advancedAlchemy);
 const regularFormulae = formulae.filter((entry) => entry.regularCrafting);
 
-assert.equal(formulae.length, 25, "expected twenty-five formulae after Feedback 10");
+assert.equal(formulae.length, 26, "expected twenty-six formulae");
 assert.equal(advancedFormulae.length, 4, "expected four Advanced Alchemy formulae");
-assert.equal(regularFormulae.length, 21, "expected twenty-one regular crafting formulae");
+assert.equal(regularFormulae.length, 22, "expected twenty-two regular crafting formulae");
 assert.equal(entries.filter((entry) => entry.typeLabel === "Character").length, 4);
 assert.equal(byId["translate-chip"].headingLabel, "Focus 2");
 assert.equal(byId["universal-directive"].headingLabel, "Focus 1");
@@ -120,7 +120,7 @@ assert.match(byId["rebels-revolver-restored"].contentHtml, /Martial Weapons/);
 assert.match(byId["we4land-venting-and-submersion"].contentHtml, /Conditions\.aspx\?ID=92/);
 
 assert.match(byId["antler-ammunition"].contentHtml, /<dt>Price<\/dt><dd>7 gp<\/dd>/);
-assert.match(byId["antler-ammunition"].contentHtml, /<dt>Ammunition<\/dt><dd>Arrows and bolts<\/dd>/);
+assert.match(byId["antler-ammunition"].contentHtml, /<dt>Ammunition<\/dt><dd>Firearm rounds<\/dd>/);
 assert.match(byId["antler-ammunition"].contentHtml, /<dt>Bulk<\/dt><dd>—<\/dd>/);
 assert.match(byId.cryomister.contentHtml, /<dt>Price<\/dt><dd>3 gp<\/dd>/);
 assert.match(byId["demortification-oil"].contentHtml, /<dt>Price<\/dt><dd>25 gp<\/dd>/);
@@ -154,26 +154,27 @@ for (const entry of regularFormulae) {
 }
 
 const expectedCrafting = {
-  "formula-quicksilver-mutagen-lesser": [13, 2, 2, 0.2],
-  "formula-dread-ampoule-lesser": [13, 1.5, 1.5, 0.15],
-  "formula-glue-bomb-lesser": [13, 1.5, 1.5, 0.15],
-  "formula-smoke-ball-lesser": [13, 1.5, 1.5, 0.15],
-  "formula-non-lethal-ammunition": [13, 1.5, 1.5, 0.15],
-  "formula-antler-ammunition": [16, 3.5, 3.5, 0.35],
-  "formula-creepy-crawly-crock": [13, 5, 5, 1],
-  "formula-flamethrower": [23, 18, 18, 3.5],
-  "formula-flare-cartridge": [20, 2, 2, 0.4],
+  "formula-spike-launcher": [24, 125, 125, 25.0],
+  "formula-integrated-silencer": [20, 25, 25, 5.0],
+  "formula-quicksilver-mutagen-lesser": [13, 2, 2, 0.4],
+  "formula-dread-ampoule-lesser": [13, 1.5, 1.5, 0.3],
+  "formula-glue-bomb-lesser": [13, 1.5, 1.5, 0.3],
+  "formula-smoke-ball-lesser": [13, 1.5, 1.5, 0.3],
+  "formula-non-lethal-ammunition": [13, 1.5, 1.5, 0.3],
+  "formula-antler-ammunition": [14, 3.5, 3.5, 0.7],
+  "formula-creepy-crawly-crock": [13, 5, 5, 1.0],
+  "formula-flamethrower": [23, 17.5, 17.5, 3.5],
+  "formula-flare-cartridge": [18, 2, 2, 0.4],
   "formula-flare-pistol": [20, 1.5, 1.5, 0.3],
   "formula-galvanic-derringer": [21, 12.5, 12.5, 2.5],
-  "formula-rebels-revolver": [19, 10, 10, 2],
+  "formula-rebels-revolver": [19, 10, 10, 2.0],
   "formula-seeker-rifle": [21, 4, 4, 0.8],
-  "formula-inubrix-ammunition": [33, 25, 25, 5],
+  "formula-inubrix-ammunition": [33, 25, 25, 5.0],
   "formula-alchemists-fire-lesser": [15, 1.5, 1.5, 0.3],
   "formula-bottled-lightning-lesser": [15, 1.5, 1.5, 0.3],
   "formula-silencer": [14, 0.05, 0.05, 0.01],
   "formula-earplugs": [12, 0.05, 0.05, 0.01],
-  "formula-black-powder-dose-or-round": [14, 0.01, "-", 0.01],
-  "formula-black-powder-horn": [16, 2.5, 2.5, 0.5],
+  "formula-black-powder-dose-or-round": [14, 0.01, "-", 0.001],
   "formula-generic-firearm-ammunition": [14, 0.05, 0.05, 0.01]
 };
 
@@ -185,16 +186,17 @@ for (const [id, [dc, initial, final, tenPercent]] of Object.entries(expectedCraf
 }
 
 const expectedCraftingBreakdowns = {
+  "formula-spike-launcher": "24 (22 from item level, +2 from uncommon)",
+  "formula-integrated-silencer": "20 (18 from item level, +2 from uncommon)",
   "formula-alchemists-fire-lesser": "15 (15 from item level)",
-  "formula-antler-ammunition": "16 (16 from item level)",
+  "formula-antler-ammunition": "14 (16 from item level, -2 from previous crafting)",
   "formula-bottled-lightning-lesser": "15 (15 from item level)",
   "formula-black-powder-dose-or-round": "14 (14 from item level, +2 from uncommon, -2 from previous crafting)",
-  "formula-black-powder-horn": "16 (16 from item level, +2 from uncommon, -2 from previous crafting)",
   "formula-creepy-crawly-crock": "13 (13 from item level)",
-  "formula-dread-ampoule-lesser": "13 (13 from item level)",
+  "formula-dread-ampoule-lesser": "13 (15 from item level, -2 from previous crafting)",
   "formula-earplugs": "12 (14 from item level, -2 from previous crafting)",
   "formula-flamethrower": "23 (18 from item level, +5 from rare)",
-  "formula-flare-cartridge": "20 (15 from item level, +5 from rare)",
+  "formula-flare-cartridge": "18 (15 from item level, +5 from rare, -2 from previous crafting)",
   "formula-flare-pistol": "20 (15 from item level, +5 from rare)",
   "formula-galvanic-derringer": "21 (16 from item level, +5 from rare)",
   "formula-generic-firearm-ammunition": "14 (14 from item level, +2 from uncommon, -2 from previous crafting)",
@@ -226,7 +228,6 @@ const formulaArchiveLinks = {
   "formula-alchemists-fire-lesser": "https://2e.aonprd.com/Equipment.aspx?ID=3287",
   "formula-bottled-lightning-lesser": "https://2e.aonprd.com/Equipment.aspx?ID=3290",
   "formula-black-powder-dose-or-round": "https://2e.aonprd.com/Equipment.aspx?ID=1190",
-  "formula-black-powder-horn": "https://2e.aonprd.com/Equipment.aspx?ID=1190",
   "formula-generic-firearm-ammunition": "https://2e.aonprd.com/Weapons.aspx?ID=211",
   "formula-silencer": "https://2e.aonprd.com/Equipment.aspx?ID=1206",
   "formula-earplugs": "https://2e.aonprd.com/Equipment.aspx?ID=1203"
@@ -256,11 +257,11 @@ assert.match(crockFormula.contentHtml, /#entry\/creepy-crawly-crock/);
 
 assert.equal(typeof formulaFilters.matches, "function");
 const expectedFormulaFilterCounts = {
-  all: 25,
+  all: 26,
   advanced: 4,
-  regular: 21,
+  regular: 22,
   ritsa: 1,
-  we4land: 24
+  we4land: 25
 };
 for (const [filter, count] of Object.entries(expectedFormulaFilterCounts)) {
   assert.equal(
@@ -271,14 +272,14 @@ for (const [filter, count] of Object.entries(expectedFormulaFilterCounts)) {
 }
 
 const expectedCombinedFormulaFilterCounts = [
-  [["ritsa", "we4land"], 25],
-  [["regular", "advanced"], 25],
+  [["ritsa", "we4land"], 26],
+  [["regular", "advanced"], 26],
   [["ritsa", "advanced"], 0],
   [["ritsa", "regular"], 1],
   [["we4land", "advanced"], 4],
-  [["we4land", "regular"], 20],
+  [["we4land", "regular"], 21],
   [["ritsa", "we4land", "advanced"], 4],
-  [["ritsa", "we4land", "regular"], 21]
+  [["ritsa", "we4land", "regular"], 22]
 ];
 for (const [filters, count] of expectedCombinedFormulaFilterCounts) {
   assert.equal(
@@ -379,7 +380,7 @@ for (const id of feedback7NewEntries) {
   assert.ok(byId[id], `Feedback 7 entry ${id} is missing`);
   assert.match(byId[id].source, /Compendium-Items-25-8-26\.json/);
 }
-assert.equal(entries.filter((entry) => entry.category === "Items").length, 46);
+assert.equal(entries.filter((entry) => entry.category === "Items").length, 47);
 assert.equal(entries.filter((entry) => entry.category === "Oziza").length, 4);
 assert.equal(entries.filter((entry) => entry.category === "Saraik").length, 3);
 assert.equal(byId["tiger-stance-claws"].category, "Saraik");
@@ -469,7 +470,6 @@ assert.match(byId["formula-rebels-revolver"].contentHtml, /#entry\/rebels-revolv
 
 for (const id of [
   "formula-black-powder-dose-or-round",
-  "formula-black-powder-horn",
   "formula-generic-firearm-ammunition"
 ]) {
   assert.match(byId[id].source, /Feedback 10/);
@@ -478,7 +478,7 @@ for (const id of [
 }
 assert.match(byId["formula-black-powder-dose-or-round"].contentHtml, /<dt>Final Cost<\/dt><dd>-<\/dd>/);
 
-assert.equal(formulae.filter((entry) => entry.formulaOwners.includes("WE4LAND")).length, 24);
+assert.equal(formulae.filter((entry) => entry.formulaOwners.includes("WE4LAND")).length, 25);
 assert.equal(formulae.filter((entry) => entry.formulaOwners.includes("Ritsa")).length, 1);
 
 for (const retiredFormulaId of ["formula-alchemists-toolkit"]) {
@@ -604,9 +604,20 @@ assert.doesNotMatch(
 assert.match(htmlSource, /id="manage-visibility"/);
 assert.match(htmlSource, /id="visibility-dialog"/);
 assert.match(htmlSource, /id="visibility-manager-list"/);
-assert.match(htmlSource, /id="entry-total">109</);
+assert.match(htmlSource, /id="entry-total">111</);
 assert.match(htmlSource, /id="collection-total">14</);
 assert.match(htmlSource, /id="formula-filters"/);
 
-console.log("Production compendium validation passed: 109 entries, 14 collections, and canonical data is current.");
+console.log("Production compendium validation passed: 111 entries, 14 collections, and canonical data is current.");
 
+
+assert.equal(byId["integrated-silencer"].levelLabel, "Item 3");
+assert.match(byId["integrated-silencer"].contentHtml, /50 gp/);
+assert.match(byId["formula-integrated-silencer"].contentHtml, /#entry\/integrated-silencer/);
+assert.match(byId["formula-black-powder-dose-or-round"].contentHtml, /Keg/);
+assert.equal(byId["formula-black-powder-horn"], undefined);
+for (const {crafting, contentHtml} of regularFormulae) {
+  const full = crafting.initial + (crafting.final === "-" ? 0 : crafting.final);
+  assert.ok(Math.abs(crafting.tenPercent - full / 10) < 1e-8);
+  assert.match(contentHtml, /10% of Item Cost/);
+}

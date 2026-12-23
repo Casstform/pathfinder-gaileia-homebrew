@@ -835,7 +835,8 @@
 
     if (hash.startsWith("entry/")) {
       window.scrollTo({ top: 0, behavior: "auto" });
-      showEntry(decodeURIComponent(hash.slice("entry/".length)));
+      const id = decodeURIComponent(hash.slice("entry/".length));
+      showEntry(id === "formula-black-powder-horn" ? "formula-black-powder-dose-or-round" : id);
       return;
     }
 
